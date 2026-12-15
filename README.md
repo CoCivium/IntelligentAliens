@@ -62,3 +62,5 @@
 - [The Provocative - opening verse and questions](PROVOCATIVE.md)
 
 - [All-chapter evolution register](chapter-evolution-register.json)
+
+- [Chapter visual scaffold](grams/README.md)
