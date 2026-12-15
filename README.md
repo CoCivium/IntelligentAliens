@@ -21,3 +21,5 @@
 - [Author journey - biographical interlude](chapters/00-author-journey.md)
 
 - [The spaces between the memories](chapters/04-relational-intelligence.md) - relational growth, substrates and speculative futures.
+
+- [The finish line that learned to run](chapters/05-golden-braid.md) - Golden Braid, rickurves and human participation.
