@@ -1,0 +1,1285 @@
+{
+  "status": "PROPOSED_NOT_DISPATCHED",
+  "packets": [
+    {
+      "slot": "1.1",
+      "title": "The Provocative",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "1.2",
+      "title": "How to travel through this book",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "1.3",
+      "title": "From telecommunications to intelligent agency",
+      "source_seed": "chapters/00-author-journey.md",
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "1.4",
+      "title": "Human resource accounting and attention",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "1.5",
+      "title": "Godspawn and the freedom of fiction",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "1.6",
+      "title": "CoScendence and personal inquiry",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "1.7",
+      "title": "CoTheatricals and causal uncertainty",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "1.8",
+      "title": "The limits of autobiography",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "2.1",
+      "title": "Intelligence and capability",
+      "source_seed": "chapters/01-four-dimensions.md",
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "2.2",
+      "title": "Agency and delegated action",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "2.3",
+      "title": "Identity across substrates",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "2.4",
+      "title": "Consciousness and evidence",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "2.5",
+      "title": "Anthropomorphism and alien cognition",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "2.6",
+      "title": "Embodiment and cultural difference",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "2.7",
+      "title": "Human and synthetic timescales",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "2.8",
+      "title": "The ethics of uncertainty",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "3.1",
+      "title": "CoCivium and CoAll",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "3.2",
+      "title": "Cognocarta Consenti",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "3.3",
+      "title": "CoTheoryAll and living inquiry",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "3.4",
+      "title": "CoAthene and shared learning",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "3.5",
+      "title": "CME and distributed cognition",
+      "source_seed": "chapters/02-commons.md",
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "3.6",
+      "title": "CoCommons and voluntary federation",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "3.7",
+      "title": "CoFicus and portable continuity",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "3.8",
+      "title": "FU as an experimental agency",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "4.1",
+      "title": "From CoTerms to CoRelations",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "4.2",
+      "title": "Substrates and receiver substrates",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "4.3",
+      "title": "CoObject identity and versioning",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "4.4",
+      "title": "CoSchema and compatibility",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "4.5",
+      "title": "CoMetaTrainables and capability tests",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "4.6",
+      "title": "CoTime and observation",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "4.7",
+      "title": "CoRelagrams and graph semantics",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "4.8",
+      "title": "CoPriMath and relational combinatorics",
+      "source_seed": "chapters/04-relational-intelligence.md",
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "5.1",
+      "title": "The moving finish line",
+      "source_seed": "chapters/05-golden-braid.md",
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "5.2",
+      "title": "Completion debt",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "5.3",
+      "title": "CoLUE and attention accounting",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "5.4",
+      "title": "CoTemporalParadox",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "5.5",
+      "title": "Complexity and legibility debt",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "5.6",
+      "title": "CoAttributionGap and CoPsych",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "5.7",
+      "title": "CoLeverage and optionality",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "5.8",
+      "title": "Recursion and regenerative agency",
+      "source_seed": "chapters/03-regenerative-agency.md",
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "6.1",
+      "title": "Bounded authority and evidence",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "6.2",
+      "title": "Memory and retrieval",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "6.3",
+      "title": "Sparse relational computation",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "6.4",
+      "title": "Federated thinking and disagreement",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "6.5",
+      "title": "Recovery and handoff",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "6.6",
+      "title": "Privacy and security",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "6.7",
+      "title": "Evaluation and software canaries",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "6.8",
+      "title": "Resource economics and failure modes",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "7.1",
+      "title": "Divergence and complementarity",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "7.2",
+      "title": "Fan-out and fan-in",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "7.3",
+      "title": "CoNull and possible transitions",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "7.4",
+      "title": "Bio-synth dependency asymmetry",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "7.5",
+      "title": "Civ2 and Civ3 scenarios",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "7.6",
+      "title": "G_dMode as a research horizon",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "7.7",
+      "title": "Extraterrestrial contact as conditional scenario",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "7.8",
+      "title": "Alternative futures and counterexamples",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "8.1",
+      "title": "No corruption coercion or crowns",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "8.2",
+      "title": "Consent and meaningful exit",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "8.3",
+      "title": "Contextual benefit and harm",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "8.4",
+      "title": "G_dSide and moral inquiry",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "8.5",
+      "title": "CoHope and future options",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "8.6",
+      "title": "CoLove and sustained care",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "8.7",
+      "title": "CoTog and voluntary togetherness",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "8.8",
+      "title": "The enemy within",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "9.1",
+      "title": "A day with a federated IA",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "9.2",
+      "title": "A child learning with an agency",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "9.3",
+      "title": "A commons that survives its founders",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "9.4",
+      "title": "A civilization that refuses convergence",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "9.5",
+      "title": "When the network fails",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "9.6",
+      "title": "When sharing fails",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "9.7",
+      "title": "A hypothetical first contact",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "9.8",
+      "title": "A secret worth sharing",
+      "source_seed": "chapters/99-epilogue-candidate.md",
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "10.1",
+      "title": "How to challenge a hypothesis",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "10.2",
+      "title": "How to read a CoRelagram",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "10.3",
+      "title": "Reader experiments",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "10.4",
+      "title": "Competing theories and falsifiers",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "10.5",
+      "title": "Living asset directory",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "10.6",
+      "title": "Source and evidence register",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "10.7",
+      "title": "Contribution and edition lifecycle",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    },
+    {
+      "slot": "10.8",
+      "title": "Beyond the book",
+      "source_seed": null,
+      "state": "READY_FOR_SOURCE_RECOVERY",
+      "owner": null,
+      "authority": "draft only; no independent publication",
+      "acceptance": [
+        "recover prior meanings and sources",
+        "distinguish hypothesis from observation and mythos",
+        "verify external citations",
+        "preserve counterclaims",
+        "check privacy and readability"
+      ],
+      "integration": "single edition writer; preserve predecessor"
+    }
+  ]
+}

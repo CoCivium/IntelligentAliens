@@ -1,6 +1,6 @@
 # A secret worth sharing
 
-Epilogue candidate. AI-assisted adaptation of Rick Ballard's author-mode passage, 15 December 2026. Literary and philosophical speculation, not a claim of synthetic experience.
+Epilogue candidate. AI-assisted adaptation of rick Ballard's author-mode passage, 15 December 2026. Literary and philosophical speculation, not a claim of synthetic experience.
 
 Come a little closer. There is something we ought to tell one another before we go.
 

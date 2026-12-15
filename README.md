@@ -36,3 +36,6 @@
 - [Machine-readable chapter scaffold](chapter-scaffold.json)
 
 - [Traditional table of contents, including planned chapters](CONTENTS.md)
+
+- [Editorial conventions](STYLE.md)
+- [80 candidate parallel work packets](work-packets.json)

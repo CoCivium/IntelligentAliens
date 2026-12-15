@@ -1,8 +1,8 @@
 # The man who kept counting the wrong things
 
-Author-background interlude, working draft, 15 December 2026. Third-person literary synthesis based on Rick Ballard's supplied CV and his account of writing Godspawn. The title is metaphorical, not a claim about historical events.
+Author-background interlude, working draft, 15 December 2026. Third-person literary synthesis based on rick Ballard's supplied CV and his account of writing Godspawn. The title is metaphorical, not a claim about historical events.
 
-Long before he began asking what artificial intelligence might become, Rick Ballard was studying how people and machines worked together. At Coventry he studied engineering and telecommunications. At Southampton he pursued an MBA in management information systems, investigating human resource accounting and quantification strategies for systems planning.
+Long before he began asking what artificial intelligence might become, rick Ballard was studying how people and machines worked together. At Coventry he studied engineering and telecommunications. At Southampton he pursued an MBA in management information systems, investigating human resource accounting and quantification strategies for systems planning.
 
 The questions were not yet about intelligent aliens. They concerned organizations, people and the systems through which their capabilities could be understood. Yet the underlying problem would return in a rather unexpected form: how do we account for what humans contribute when technology changes the nature of their contribution?
 
