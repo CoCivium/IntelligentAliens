@@ -64,3 +64,5 @@
 - [All-chapter evolution register](chapter-evolution-register.json)
 
 - [Chapter visual scaffold](grams/README.md)
+
+- [The pattern that makes patterns](chapters/13-pattern-that-makes-patterns.md) - recursive relational architecture.
