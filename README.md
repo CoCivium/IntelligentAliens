@@ -41,3 +41,5 @@
 - [80 candidate parallel work packets](work-packets.json)
 
 - [A theory that wants to be wrong](chapters/06-theory-that-wants-to-be-wrong.md) - CoTheoryAll and living inquiry.
+
+- [Who does the work when nobody is in charge?](chapters/07-distributed-work.md) - scholarly bridges and a comparative research proposal.
