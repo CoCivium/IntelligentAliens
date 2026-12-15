@@ -1,0 +1,134 @@
+{
+  "source_commit": "b7348993bdfa981bf85be5abc964c97e28107337",
+  "status": "CANDIDATE_REVIEW_PLAN",
+  "opening": "PROVOCATIVE.md",
+  "chapters": [
+    {
+      "source": "chapters/00-author-journey.md",
+      "sha256": "f382e01e93b40fa9db4726b1e09a1794b8131e444b2761e566843675c26b2058",
+      "words": 499,
+      "theme": "Human journey",
+      "revision_focus": "Connect Southampton human resource accounting to completion debt; distinguish memoir from CV facts.",
+      "qualification_needed": "Recover dissertation date and public career sources; no private family details.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    },
+    {
+      "source": "chapters/01-four-dimensions.md",
+      "sha256": "453adbfacedfd3ce6ec7ac3d2da87ee067dca1dd068110cd5670389b5ed83fc9",
+      "words": 694,
+      "theme": "Other minds",
+      "revision_focus": "Distinguish capability, authority, continuity and subjective experience.",
+      "qualification_needed": "Compare distributed cognition and philosophy of mind; avoid a consciousness score.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    },
+    {
+      "source": "chapters/02-commons.md",
+      "sha256": "78e4cb56b2e0de4bff0d10a333d2c1b6d7595c1da628cfc56e7e6b6a6000854f",
+      "words": 665,
+      "theme": "Living commons",
+      "revision_focus": "Test governance as well as capability composition.",
+      "qualification_needed": "Compare Hutchins, Ostrom and Hirschman; verify CoFicus and CME priors.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    },
+    {
+      "source": "chapters/03-regenerative-agency.md",
+      "sha256": "a79773e571cd6fe5884aa35c2c92dbc2e10436d3fc2bdfd4ed32a0bf8641bb23",
+      "words": 684,
+      "theme": "Regenerative agency",
+      "revision_focus": "Distinguish discovery from obligation and opportunity from usable capability.",
+      "qualification_needed": "Compare Sen, counterfactual evaluation and recursive maintenance costs.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    },
+    {
+      "source": "chapters/04-relational-intelligence.md",
+      "sha256": "322904558632b457a237d130f31149cdd9720527f3449637f90b991749cafd96",
+      "words": 611,
+      "theme": "Relational foundations",
+      "revision_focus": "Separate potential edges from useful relations and computational access.",
+      "qualification_needed": "Recover CoObject, CoSchema, CoGibberTru and receiver substrate definitions.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    },
+    {
+      "source": "chapters/05-golden-braid.md",
+      "sha256": "cdedd0d667c4bee748444c3bc24b544cfa16490c614db052cef8f64c9fe33856",
+      "words": 678,
+      "theme": "Paradoxes of progress",
+      "revision_focus": "Connect completion ratio to temporal mismatch and attribution.",
+      "qualification_needed": "Test alternative explanations; integrate historical Golden Braid graphics only after provenance checks.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    },
+    {
+      "source": "chapters/06-theory-that-wants-to-be-wrong.md",
+      "sha256": "6bd965784cc08ec8d7ac98bb997f4c32c9ebe0ceb2c3480608f05e199d8205ef",
+      "words": 465,
+      "theme": "Living theories",
+      "revision_focus": "Make falsifiers and negative results addressable.",
+      "qualification_needed": "Recover CC public boundary and CoTheoryAll lineage.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    },
+    {
+      "source": "chapters/07-distributed-work.md",
+      "sha256": "1f6b0ae61d6b6a13276ed908f76240334573c1b420001bd1d199a94f2d627cd6",
+      "words": 374,
+      "theme": "Distributed work",
+      "revision_focus": "Connect distributed cognition, governance and residual work.",
+      "qualification_needed": "Verify full texts and compare centralized and non-AI baselines.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    },
+    {
+      "source": "chapters/08-when-two-ideas-meet.md",
+      "sha256": "79c9a62b05e2c47a4db95ce99fc57e98e012461bb31fa738e390a1210942b34c",
+      "words": 477,
+      "theme": "Creative recombination",
+      "revision_focus": "Add recurring unexpected connections and inversions.",
+      "qualification_needed": "Verify creativity scholarship; preserve unsuccessful combinations.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    },
+    {
+      "source": "chapters/09-collective-freedom.md",
+      "sha256": "74a9895388149ec55685c67658a06e68b0e3c0473d2f1426ee7ea6d565f7e350",
+      "words": 465,
+      "theme": "Collective freedom",
+      "revision_focus": "Distinguish practical exit and voice from formal options.",
+      "qualification_needed": "Test distributional effects and resource costs, not only aggregate performance.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    },
+    {
+      "source": "chapters/10-alien-clocks.md",
+      "sha256": "98458af26cb7b6c53aedc68df1f3acc2ee6485cb02b708744fe502e54fa65eb1",
+      "words": 691,
+      "theme": "Alien clocks",
+      "revision_focus": "Separate human attendance, authority and dependency ordering.",
+      "qualification_needed": "Recover benchmark artifacts and scheduling priors; test human waiting separately.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    },
+    {
+      "source": "chapters/11-alien-presence.md",
+      "sha256": "bbc8d0e8c1c0bc8ebbf55c954f45cf76336b2f565052450d6889c6484d4ea2a3",
+      "words": 517,
+      "theme": "Persistent presence",
+      "revision_focus": "Distinguish familiar front, identity and actual commitments.",
+      "qualification_needed": "Test recovery, refusal, translation and continuity across providers.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    },
+    {
+      "source": "chapters/12-two-civilizations.md",
+      "sha256": "64367b34ef0b3f2d07c07d7a328c7b10a0cc68030dc504236af1100e23845546",
+      "words": 537,
+      "theme": "Comparative civilizations",
+      "revision_focus": "Expand politics, economics, family, meaning, conflict and peace into distinct research questions.",
+      "qualification_needed": "Separate physical substrate from abstract model; preserve alternative futures.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    },
+    {
+      "source": "chapters/99-epilogue-candidate.md",
+      "sha256": "ee5ffb869bc179b93776e1fa3f37de7a523c3f8a1f83b35b9194684ce3282bef",
+      "words": 478,
+      "theme": "Epilogue",
+      "revision_focus": "Return to the opening verse, choices, hope and coexistence.",
+      "qualification_needed": "Preserve author voice; distinguish poetry from empirical claims.",
+      "status": "REVIEW_PLAN_NOT_REVISED"
+    }
+  ],
+  "integration": "retain fixed editions; independently revise source chapters; one edition writer"
+}
