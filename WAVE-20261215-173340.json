@@ -1,0 +1,27 @@
+{
+  "source_commit": "7c27b0a29d1732511515d58d73d385dc8f13cc45",
+  "new_chapters": [
+    {
+      "path": "chapters/16-the-cost-of-being-needed.md",
+      "words": 261,
+      "sha256": "8f81cf7346c3fa339af310b3035a18b2564372d815fc8d25be12767be00d0d91"
+    },
+    {
+      "path": "chapters/17-civilizations-that-can-be-wrong.md",
+      "words": 287,
+      "sha256": "22cdfdc98549a6b771e4cd63c1c2509749babb2e650fa23980cf56cc8d91b02c"
+    },
+    {
+      "path": "chapters/18-the-value-of-the-unused.md",
+      "words": 263,
+      "sha256": "ebc2cf7098811c68de3622b2190b529adb16e9d6d9dffe63803c946a20bd71e6"
+    }
+  ],
+  "status": "CANDIDATE_MANUSCRIPT",
+  "limits": [
+    "not scholarly reviewed",
+    "not integrated into v0.4",
+    "no independent agent dispatch"
+  ],
+  "prior_frontier": "FRONTIER-20261215.json"
+}

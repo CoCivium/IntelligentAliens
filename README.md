@@ -76,3 +76,8 @@
 - [Reading source](editions/IntelligentAliens-v0.4.md)
 - [Manifest](editions/IntelligentAliens-v0.4.manifest.json)
 - [Recovery frontier](FRONTIER-20261215.json)
+
+## Further research wave
+- [The cost of being needed](chapters/16-the-cost-of-being-needed.md)
+- [Civilizations that can afford to be wrong](chapters/17-civilizations-that-can-be-wrong.md)
+- [The value of what we do not yet need](chapters/18-the-value-of-the-unused.md)
