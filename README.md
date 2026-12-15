@@ -10,3 +10,5 @@
 - [Four things we keep mistaking for one another](chapters/01-four-dimensions.md) - expanded chapter; not yet incorporated into the v0.1 EPUB.
 
 - [The intelligence that lives between things](chapters/02-commons.md) - expanded commons and continuity chapter.
+
+- [The difference between doing and enabling](chapters/03-regenerative-agency.md) - leverage, optionality and recursive agency.
