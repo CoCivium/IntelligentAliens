@@ -49,3 +49,5 @@
 - [A civilization clever enough to set us free](chapters/09-collective-freedom.md)
 
 - [The alien that never watches the clock](chapters/10-alien-clocks.md) - temporal coexistence and human-scale completion.
+
+- [The alien that never left](chapters/11-alien-presence.md) - overlapping civilizations and persistent bridges.
