@@ -1,0 +1,1407 @@
+{
+  "status": "PROVISIONAL_DISCOVERY_INDEX",
+  "scope": "100 candidate research categories in ten organizing groups; not 100 established mathematical laws",
+  "research_root": "https://github.com/CoCivium/GluKeyCivH0",
+  "entries": [
+    {
+      "id": "RK001",
+      "family_candidate": "Completion and progress",
+      "category_candidate": "Moving completion boundary",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK002",
+      "family_candidate": "Completion and progress",
+      "category_candidate": "Absolute versus relative progress",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK003",
+      "family_candidate": "Completion and progress",
+      "category_candidate": "Completion debt",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK004",
+      "family_candidate": "Completion and progress",
+      "category_candidate": "Milestone latency",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK005",
+      "family_candidate": "Completion and progress",
+      "category_candidate": "Scope expansion",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK006",
+      "family_candidate": "Completion and progress",
+      "category_candidate": "Rework accumulation",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK007",
+      "family_candidate": "Completion and progress",
+      "category_candidate": "Verification lag",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK008",
+      "family_candidate": "Completion and progress",
+      "category_candidate": "Dependency bottlenecks",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK009",
+      "family_candidate": "Completion and progress",
+      "category_candidate": "Recovery overhead",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK010",
+      "family_candidate": "Completion and progress",
+      "category_candidate": "Diminishing completion returns",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK011",
+      "family_candidate": "Attention and psychology",
+      "category_candidate": "Attention scarcity",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK012",
+      "family_candidate": "Attention and psychology",
+      "category_candidate": "Interruption cost",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK013",
+      "family_candidate": "Attention and psychology",
+      "category_candidate": "Decision fatigue",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK014",
+      "family_candidate": "Attention and psychology",
+      "category_candidate": "Perceived progress",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK015",
+      "family_candidate": "Attention and psychology",
+      "category_candidate": "Expectation escalation",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK016",
+      "family_candidate": "Attention and psychology",
+      "category_candidate": "Learning burden",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK017",
+      "family_candidate": "Attention and psychology",
+      "category_candidate": "Trust calibration",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK018",
+      "family_candidate": "Attention and psychology",
+      "category_candidate": "Cognitive offloading",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK019",
+      "family_candidate": "Attention and psychology",
+      "category_candidate": "Alienation gap",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK020",
+      "family_candidate": "Attention and psychology",
+      "category_candidate": "Recovery burden",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK021",
+      "family_candidate": "Time and coordination",
+      "category_candidate": "Human serialization",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK022",
+      "family_candidate": "Time and coordination",
+      "category_candidate": "Parallel makespan",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK023",
+      "family_candidate": "Time and coordination",
+      "category_candidate": "Predictive preparation",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK024",
+      "family_candidate": "Time and coordination",
+      "category_candidate": "Temporal mismatch",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK025",
+      "family_candidate": "Time and coordination",
+      "category_candidate": "Coordination overhead",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK026",
+      "family_candidate": "Time and coordination",
+      "category_candidate": "Waiting versus working",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK027",
+      "family_candidate": "Time and coordination",
+      "category_candidate": "Synchronization cost",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK028",
+      "family_candidate": "Time and coordination",
+      "category_candidate": "Asynchronous continuity",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK029",
+      "family_candidate": "Time and coordination",
+      "category_candidate": "Deadline compression",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK030",
+      "family_candidate": "Time and coordination",
+      "category_candidate": "Generational horizons",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK031",
+      "family_candidate": "Knowledge and research",
+      "category_candidate": "Knowledge accumulation",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK032",
+      "family_candidate": "Knowledge and research",
+      "category_candidate": "Discovery versus validation",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK033",
+      "family_candidate": "Knowledge and research",
+      "category_candidate": "Information retrieval burden",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK034",
+      "family_candidate": "Knowledge and research",
+      "category_candidate": "Obsolescence",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK035",
+      "family_candidate": "Knowledge and research",
+      "category_candidate": "Research duplication",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK036",
+      "family_candidate": "Knowledge and research",
+      "category_candidate": "Recombination opportunity",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK037",
+      "family_candidate": "Knowledge and research",
+      "category_candidate": "Theory correction latency",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK038",
+      "family_candidate": "Knowledge and research",
+      "category_candidate": "Evidence decay",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK039",
+      "family_candidate": "Knowledge and research",
+      "category_candidate": "Archive optionality",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK040",
+      "family_candidate": "Knowledge and research",
+      "category_candidate": "Translation loss",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK041",
+      "family_candidate": "Agency and freedom",
+      "category_candidate": "Capability versus autonomy",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK042",
+      "family_candidate": "Agency and freedom",
+      "category_candidate": "Delegation burden",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK043",
+      "family_candidate": "Agency and freedom",
+      "category_candidate": "Practical exit cost",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK044",
+      "family_candidate": "Agency and freedom",
+      "category_candidate": "Permission latency",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK045",
+      "family_candidate": "Agency and freedom",
+      "category_candidate": "Choice overload",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK046",
+      "family_candidate": "Agency and freedom",
+      "category_candidate": "Dependency concentration",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK047",
+      "family_candidate": "Agency and freedom",
+      "category_candidate": "Regenerative agency",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK048",
+      "family_candidate": "Agency and freedom",
+      "category_candidate": "Meaningful participation",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK049",
+      "family_candidate": "Agency and freedom",
+      "category_candidate": "Authority drift",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK050",
+      "family_candidate": "Agency and freedom",
+      "category_candidate": "Recoverable commitments",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK051",
+      "family_candidate": "Technology and resources",
+      "category_candidate": "Compute scaling",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK052",
+      "family_candidate": "Technology and resources",
+      "category_candidate": "Energy cost",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK053",
+      "family_candidate": "Technology and resources",
+      "category_candidate": "Storage maintenance",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK054",
+      "family_candidate": "Technology and resources",
+      "category_candidate": "Communication bottlenecks",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK055",
+      "family_candidate": "Technology and resources",
+      "category_candidate": "Complexity tax",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK056",
+      "family_candidate": "Technology and resources",
+      "category_candidate": "Automation residual work",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK057",
+      "family_candidate": "Technology and resources",
+      "category_candidate": "Maintenance debt",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK058",
+      "family_candidate": "Technology and resources",
+      "category_candidate": "Reliability scaling",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK059",
+      "family_candidate": "Technology and resources",
+      "category_candidate": "Resource contention",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK060",
+      "family_candidate": "Technology and resources",
+      "category_candidate": "Substrate migration",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK061",
+      "family_candidate": "Institutions and economics",
+      "category_candidate": "Productivity versus distribution",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK062",
+      "family_candidate": "Institutions and economics",
+      "category_candidate": "Coordination versus centralization",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK063",
+      "family_candidate": "Institutions and economics",
+      "category_candidate": "Institutional inertia",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK064",
+      "family_candidate": "Institutions and economics",
+      "category_candidate": "Governance overhead",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK065",
+      "family_candidate": "Institutions and economics",
+      "category_candidate": "Innovation diffusion",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK066",
+      "family_candidate": "Institutions and economics",
+      "category_candidate": "Market concentration",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK067",
+      "family_candidate": "Institutions and economics",
+      "category_candidate": "Commons maintenance",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK068",
+      "family_candidate": "Institutions and economics",
+      "category_candidate": "Externalized costs",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK069",
+      "family_candidate": "Institutions and economics",
+      "category_candidate": "Resilience investment",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK070",
+      "family_candidate": "Institutions and economics",
+      "category_candidate": "Institutional correction",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK071",
+      "family_candidate": "Culture and relationships",
+      "category_candidate": "Divergence versus cooperation",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK072",
+      "family_candidate": "Culture and relationships",
+      "category_candidate": "Bridge quality",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK073",
+      "family_candidate": "Culture and relationships",
+      "category_candidate": "Shared meaning",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK074",
+      "family_candidate": "Culture and relationships",
+      "category_candidate": "Language evolution",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK075",
+      "family_candidate": "Culture and relationships",
+      "category_candidate": "Cultural retention",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK076",
+      "family_candidate": "Culture and relationships",
+      "category_candidate": "Relationship maintenance",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK077",
+      "family_candidate": "Culture and relationships",
+      "category_candidate": "Identity continuity",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK078",
+      "family_candidate": "Culture and relationships",
+      "category_candidate": "Plurality versus convergence",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK079",
+      "family_candidate": "Culture and relationships",
+      "category_candidate": "Intergenerational transfer",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK080",
+      "family_candidate": "Culture and relationships",
+      "category_candidate": "Mutual trust",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK081",
+      "family_candidate": "Civilizations and ecology",
+      "category_candidate": "Collective capability versus freedom",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK082",
+      "family_candidate": "Civilizations and ecology",
+      "category_candidate": "Resource sustainability",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK083",
+      "family_candidate": "Civilizations and ecology",
+      "category_candidate": "Adaptation lag",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK084",
+      "family_candidate": "Civilizations and ecology",
+      "category_candidate": "Civilizational resilience",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK085",
+      "family_candidate": "Civilizations and ecology",
+      "category_candidate": "Conflict escalation",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK086",
+      "family_candidate": "Civilizations and ecology",
+      "category_candidate": "Cooperation stability",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK087",
+      "family_candidate": "Civilizations and ecology",
+      "category_candidate": "Ecological recovery",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK088",
+      "family_candidate": "Civilizations and ecology",
+      "category_candidate": "Infrastructure dependence",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK089",
+      "family_candidate": "Civilizations and ecology",
+      "category_candidate": "Cross civilization translation",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK090",
+      "family_candidate": "Civilizations and ecology",
+      "category_candidate": "Long horizon optionality",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK091",
+      "family_candidate": "Recursive and foundational",
+      "category_candidate": "Pattern composition",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK092",
+      "family_candidate": "Recursive and foundational",
+      "category_candidate": "Recursive error amplification",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK093",
+      "family_candidate": "Recursive and foundational",
+      "category_candidate": "Abstraction depth",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK094",
+      "family_candidate": "Recursive and foundational",
+      "category_candidate": "Model complexity",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK095",
+      "family_candidate": "Recursive and foundational",
+      "category_candidate": "Self modelling cost",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK096",
+      "family_candidate": "Recursive and foundational",
+      "category_candidate": "Emergent organization",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK097",
+      "family_candidate": "Recursive and foundational",
+      "category_candidate": "Relation density",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK098",
+      "family_candidate": "Recursive and foundational",
+      "category_candidate": "Meta learning overhead",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK099",
+      "family_candidate": "Recursive and foundational",
+      "category_candidate": "Representation fidelity",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    },
+    {
+      "id": "RK100",
+      "family_candidate": "Recursive and foundational",
+      "category_candidate": "Uncertainty propagation",
+      "status": "RESEARCH_QUESTION_NOT_VALIDATED_CURVE",
+      "required": [
+        "define variables and units",
+        "specify time or other independent variable",
+        "identify mechanism and comparator",
+        "locate prior research",
+        "state counterexample and falsifier",
+        "test whether distinct from other entries"
+      ]
+    }
+  ]
+}

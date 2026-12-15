@@ -83,3 +83,5 @@
 - [The value of what we do not yet need](chapters/18-the-value-of-the-unused.md)
 
 - [The burden of remembering everything](chapters/19-the-burden-of-remembering.md)
+
+- [CoRickurve research atlas](RICKURVE-ATLAS.md) - 100 candidate categories.
