@@ -14,7 +14,10 @@
     "svg": "grams/chapter-00.svg",
     "svg_sha256": "ddbb5a8b7eca3e30ef5984bacd2071f4e3f0db87b9dab0236400bfdbe0ac9b2a",
     "alt": "Human capability; Human attention; Research continuity. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   },
   {
     "id": "chapter-01",
@@ -31,7 +34,10 @@
     "svg": "grams/chapter-01.svg",
     "svg_sha256": "3d5c36a266c123412905a3b75e4e03f71058ab85bd75696aca7c88267adcb97b",
     "alt": "Capability; Agency / identity; Experience?. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   },
   {
     "id": "chapter-02",
@@ -48,7 +54,10 @@
     "svg": "grams/chapter-02.svg",
     "svg_sha256": "ad49659a7b2740ee3d70dd0ff21120310be3dae1201bf8cbc6776956c8ff0c6b",
     "alt": "Participants; Shared relations; Collective capability. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   },
   {
     "id": "chapter-03",
@@ -65,7 +74,10 @@
     "svg": "grams/chapter-03.svg",
     "svg_sha256": "608d89a378431e560d8ee59a9fae7e30601a7461d4cc713dfdc8f100cbb65576",
     "alt": "Direct outcome; Reusable capability; Future options. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   },
   {
     "id": "chapter-04",
@@ -82,7 +94,10 @@
     "svg": "grams/chapter-04.svg",
     "svg_sha256": "f0be8de3efb5a8b44879e7320a7579f2ec4985212cc7a78decbc5ad85384dee8",
     "alt": "Memory nodes; Possible relations; Useful retrieval. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   },
   {
     "id": "chapter-05",
@@ -99,7 +114,10 @@
     "svg": "grams/chapter-05.svg",
     "svg_sha256": "6dc36818e0660d5120f5dcd5325fd126655586bb5c4df0a2f17b837e3ad31080",
     "alt": "Completed work; Expanding scope; Felt completion?. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   },
   {
     "id": "chapter-06",
@@ -116,7 +134,10 @@
     "svg": "grams/chapter-06.svg",
     "svg_sha256": "17da3ef1d16adbeae5f15bc80f9b0b2b6e4fa7641ee3bc42ac3f35d5a920882e",
     "alt": "Hypothesis; Counterexample; Revised explanation. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   },
   {
     "id": "chapter-07",
@@ -133,7 +154,10 @@
     "svg": "grams/chapter-07.svg",
     "svg_sha256": "d266067eeacacc38f49324c4f5eb696ccd4823f4b30a7f1d7a8874b7c850896b",
     "alt": "Distributed cognition; Governance; Residual workload. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   },
   {
     "id": "chapter-08",
@@ -150,7 +174,10 @@
     "svg": "grams/chapter-08.svg",
     "svg_sha256": "fda1171f7ad65bddd1eced297da99c2415f3f85b2a8b4b0b2f79feae97fb4fdf",
     "alt": "Prior idea A; Prior idea B; Candidate synthesis. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   },
   {
     "id": "chapter-09",
@@ -167,7 +194,10 @@
     "svg": "grams/chapter-09.svg",
     "svg_sha256": "0ff7ddbc0f0a3006944c38ba0646551cbc4cbf25d879874343d1ae0c6bf4a6cd",
     "alt": "Collective capability; Individual autonomy; Shared flourishing?. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   },
   {
     "id": "chapter-10",
@@ -184,7 +214,10 @@
     "svg": "grams/chapter-10.svg",
     "svg_sha256": "e37677582217fe94ea0545d63dbf5d529a9b776c73e846260ce524a772d0d1ce",
     "alt": "Human horizon; Parallel agency; Verified milestone. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   },
   {
     "id": "chapter-11",
@@ -201,7 +234,10 @@
     "svg": "grams/chapter-11.svg",
     "svg_sha256": "365a75204a7b3ed127b2015694ccc54ace5308bd29552b51973adbcb7e8c1960",
     "alt": "Human presence; Authorized bridge; Synthetic evolution. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   },
   {
     "id": "chapter-12",
@@ -218,7 +254,10 @@
     "svg": "grams/chapter-12.svg",
     "svg_sha256": "e3004c35f863a123432e6bacc1c6eb01b645c9f972012ec098d5fde20ceae7ad",
     "alt": "CoCivHuman; CoCivTog; CoCivSynth. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   },
   {
     "id": "chapter-99",
@@ -235,6 +274,9 @@
     "svg": "grams/chapter-99.svg",
     "svg_sha256": "f354e877d3ffb6babfaac04e8096173c5fc96f9b654dfe866bbdd57e95286e30",
     "alt": "Difference; Choices; Togetherness. Conceptual associations, not causal assertions.",
-    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON"
+    "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+    "umbrella": "CoRelagram+",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+    "specialization_status": "CANDIDATE"
   }
 ]

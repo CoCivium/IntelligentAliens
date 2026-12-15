@@ -86,3 +86,5 @@ Fourteen initial associative header diagrams. Families are proposed projections,
 
 [Chapter](../chapters/99-epilogue-candidate.md)
 
+
+[CoRelagram+ architecture and qualification](CORELAGRAMS.md)
