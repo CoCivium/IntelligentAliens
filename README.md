@@ -70,3 +70,9 @@
 - [What is an IA? Several answers, not one](chapters/14-what-is-an-ia.md) - layered reader and research architecture.
 
 - [A common language for minds that need not think alike](chapters/15-common-language.md) - CoTheoryAll cross-session fan-in.
+
+## Recovery wave 2026-12-15
+- [Portable v0.4 EPUB](editions/IntelligentAliens-v0.4.epub)
+- [Reading source](editions/IntelligentAliens-v0.4.md)
+- [Manifest](editions/IntelligentAliens-v0.4.manifest.json)
+- [Recovery frontier](FRONTIER-20261215.json)

@@ -278,5 +278,53 @@
     "umbrella": "CoRelagram+",
     "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
     "specialization_status": "CANDIDATE"
+  },
+  {
+    "id": "chapter-13",
+    "umbrella": "CoRelagram+",
+    "chapter": "chapters/13-pattern-that-makes-patterns.md",
+    "chapter_sha256": "4cc563cc42079b06184d23ea6652a3e6174fb539ca5871f903623e3dbd4ba880",
+    "svg": "grams/chapter-13.svg",
+    "svg_sha256": "2e43b0bc6c0a3ebf19a49dedc07d05a44e1f87ca214aed32ac05f967e41b881b",
+    "title": "Patterns that make patterns",
+    "concepts": [
+      "Evidence",
+      "Pattern",
+      "Test and revision"
+    ],
+    "alt": "Evidence; Pattern; Test and revision. Thematic association only.",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY"
+  },
+  {
+    "id": "chapter-14",
+    "umbrella": "CoRelagram+",
+    "chapter": "chapters/14-what-is-an-ia.md",
+    "chapter_sha256": "b03da1917a0f2f7866bf175298dc670f4b818ef83f27a24c1771d40fc7526e8e",
+    "svg": "grams/chapter-14.svg",
+    "svg_sha256": "ff5e077a96c1a0454cc6295d38e1bc30c880a3339d172e14ac96cea2b3727037",
+    "title": "Several answers, not one",
+    "concepts": [
+      "Everyday example",
+      "Operational model",
+      "Open questions"
+    ],
+    "alt": "Everyday example; Operational model; Open questions. Thematic association only.",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY"
+  },
+  {
+    "id": "chapter-15",
+    "umbrella": "CoRelagram+",
+    "chapter": "chapters/15-common-language.md",
+    "chapter_sha256": "73089ee30031bc78e55478885bedb4a3057be4cb1da2f6e1e0b75e643c9983f2",
+    "svg": "grams/chapter-15.svg",
+    "svg_sha256": "acb65757c0e4bdc4c2a0188ab02f92e6fc1d48981ec012da85665391659f75a5",
+    "title": "A common language",
+    "concepts": [
+      "Different minds",
+      "Typed relations",
+      "Preserved difference"
+    ],
+    "alt": "Different minds; Typed relations; Preserved difference. Thematic association only.",
+    "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY"
   }
 ]

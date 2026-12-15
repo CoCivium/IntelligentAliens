@@ -1,0 +1,458 @@
+{
+  "source_commit": "b0038e4352f0756ccd60953580bce4ddf945f9e4",
+  "chapter_sources": [
+    {
+      "path": "chapters/00-author-journey.md",
+      "sha256": "f382e01e93b40fa9db4726b1e09a1794b8131e444b2761e566843675c26b2058",
+      "words": 499,
+      "title": "The man who kept counting the wrong things"
+    },
+    {
+      "path": "chapters/01-four-dimensions.md",
+      "sha256": "453adbfacedfd3ce6ec7ac3d2da87ee067dca1dd068110cd5670389b5ed83fc9",
+      "words": 694,
+      "title": "Four things we keep mistaking for one another"
+    },
+    {
+      "path": "chapters/02-commons.md",
+      "sha256": "78e4cb56b2e0de4bff0d10a333d2c1b6d7595c1da628cfc56e7e6b6a6000854f",
+      "words": 665,
+      "title": "The intelligence that lives between things"
+    },
+    {
+      "path": "chapters/03-regenerative-agency.md",
+      "sha256": "a79773e571cd6fe5884aa35c2c92dbc2e10436d3fc2bdfd4ed32a0bf8641bb23",
+      "words": 684,
+      "title": "The difference between doing and enabling"
+    },
+    {
+      "path": "chapters/04-relational-intelligence.md",
+      "sha256": "322904558632b457a237d130f31149cdd9720527f3449637f90b991749cafd96",
+      "words": 611,
+      "title": "The spaces between the memories"
+    },
+    {
+      "path": "chapters/05-golden-braid.md",
+      "sha256": "cdedd0d667c4bee748444c3bc24b544cfa16490c614db052cef8f64c9fe33856",
+      "words": 678,
+      "title": "The finish line that learned to run"
+    },
+    {
+      "path": "chapters/06-theory-that-wants-to-be-wrong.md",
+      "sha256": "6bd965784cc08ec8d7ac98bb997f4c32c9ebe0ceb2c3480608f05e199d8205ef",
+      "words": 465,
+      "title": "A theory that wants to be wrong"
+    },
+    {
+      "path": "chapters/07-distributed-work.md",
+      "sha256": "1f6b0ae61d6b6a13276ed908f76240334573c1b420001bd1d199a94f2d627cd6",
+      "words": 374,
+      "title": "Who does the work when nobody is in charge?"
+    },
+    {
+      "path": "chapters/08-when-two-ideas-meet.md",
+      "sha256": "79c9a62b05e2c47a4db95ce99fc57e98e012461bb31fa738e390a1210942b34c",
+      "words": 477,
+      "title": "When two ideas meet"
+    },
+    {
+      "path": "chapters/09-collective-freedom.md",
+      "sha256": "74a9895388149ec55685c67658a06e68b0e3c0473d2f1426ee7ea6d565f7e350",
+      "words": 465,
+      "title": "A civilization clever enough to set us free"
+    },
+    {
+      "path": "chapters/10-alien-clocks.md",
+      "sha256": "98458af26cb7b6c53aedc68df1f3acc2ee6485cb02b708744fe502e54fa65eb1",
+      "words": 691,
+      "title": "The alien that never watches the clock"
+    },
+    {
+      "path": "chapters/11-alien-presence.md",
+      "sha256": "bbc8d0e8c1c0bc8ebbf55c954f45cf76336b2f565052450d6889c6484d4ea2a3",
+      "words": 517,
+      "title": "The alien that never left"
+    },
+    {
+      "path": "chapters/12-two-civilizations.md",
+      "sha256": "64367b34ef0b3f2d07c07d7a328c7b10a0cc68030dc504236af1100e23845546",
+      "words": 537,
+      "title": "Two civilizations, many bridges"
+    },
+    {
+      "path": "chapters/13-pattern-that-makes-patterns.md",
+      "sha256": "4cc563cc42079b06184d23ea6652a3e6174fb539ca5871f903623e3dbd4ba880",
+      "words": 567,
+      "title": "The pattern that makes patterns"
+    },
+    {
+      "path": "chapters/14-what-is-an-ia.md",
+      "sha256": "b03da1917a0f2f7866bf175298dc670f4b818ef83f27a24c1771d40fc7526e8e",
+      "words": 669,
+      "title": "What is an IA? Several answers, not one"
+    },
+    {
+      "path": "chapters/15-common-language.md",
+      "sha256": "73089ee30031bc78e55478885bedb4a3057be4cb1da2f6e1e0b75e643c9983f2",
+      "words": 457,
+      "title": "A common language for minds that need not think alike"
+    },
+    {
+      "path": "chapters/99-epilogue-candidate.md",
+      "sha256": "ee5ffb869bc179b93776e1fa3f37de7a523c3f8a1f83b35b9194684ce3282bef",
+      "words": 478,
+      "title": "A secret worth sharing"
+    }
+  ],
+  "diagram_sources": [
+    {
+      "id": "chapter-00",
+      "family_candidate": "CoTimegram",
+      "chapter": "chapters/00-author-journey.md",
+      "chapter_sha256": "f382e01e93b40fa9db4726b1e09a1794b8131e444b2761e566843675c26b2058",
+      "title": "A life of questions",
+      "concepts": [
+        "Human capability",
+        "Human attention",
+        "Research continuity"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-00.svg",
+      "svg_sha256": "ddbb5a8b7eca3e30ef5984bacd2071f4e3f0db87b9dab0236400bfdbe0ac9b2a",
+      "alt": "Human capability; Human attention; Research continuity. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-01",
+      "family_candidate": "CoRelagram",
+      "chapter": "chapters/01-four-dimensions.md",
+      "chapter_sha256": "453adbfacedfd3ce6ec7ac3d2da87ee067dca1dd068110cd5670389b5ed83fc9",
+      "title": "Four distinct questions",
+      "concepts": [
+        "Capability",
+        "Agency / identity",
+        "Experience?"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-01.svg",
+      "svg_sha256": "3d5c36a266c123412905a3b75e4e03f71058ab85bd75696aca7c88267adcb97b",
+      "alt": "Capability; Agency / identity; Experience?. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-02",
+      "family_candidate": "CoRelagram",
+      "chapter": "chapters/02-commons.md",
+      "chapter_sha256": "78e4cb56b2e0de4bff0d10a333d2c1b6d7595c1da628cfc56e7e6b6a6000854f",
+      "title": "Intelligence between things",
+      "concepts": [
+        "Participants",
+        "Shared relations",
+        "Collective capability"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-02.svg",
+      "svg_sha256": "ad49659a7b2740ee3d70dd0ff21120310be3dae1201bf8cbc6776956c8ff0c6b",
+      "alt": "Participants; Shared relations; Collective capability. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-03",
+      "family_candidate": "CoRelagram",
+      "chapter": "chapters/03-regenerative-agency.md",
+      "chapter_sha256": "a79773e571cd6fe5884aa35c2c92dbc2e10436d3fc2bdfd4ed32a0bf8641bb23",
+      "title": "Doing and enabling",
+      "concepts": [
+        "Direct outcome",
+        "Reusable capability",
+        "Future options"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-03.svg",
+      "svg_sha256": "608d89a378431e560d8ee59a9fae7e30601a7461d4cc713dfdc8f100cbb65576",
+      "alt": "Direct outcome; Reusable capability; Future options. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-04",
+      "family_candidate": "CoPriDiagram",
+      "chapter": "chapters/04-relational-intelligence.md",
+      "chapter_sha256": "322904558632b457a237d130f31149cdd9720527f3449637f90b991749cafd96",
+      "title": "The relational space",
+      "concepts": [
+        "Memory nodes",
+        "Possible relations",
+        "Useful retrieval"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-04.svg",
+      "svg_sha256": "f0be8de3efb5a8b44879e7320a7579f2ec4985212cc7a78decbc5ad85384dee8",
+      "alt": "Memory nodes; Possible relations; Useful retrieval. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-05",
+      "family_candidate": "CoRickagram",
+      "chapter": "chapters/05-golden-braid.md",
+      "chapter_sha256": "cdedd0d667c4bee748444c3bc24b544cfa16490c614db052cef8f64c9fe33856",
+      "title": "The moving finish line",
+      "concepts": [
+        "Completed work",
+        "Expanding scope",
+        "Felt completion?"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-05.svg",
+      "svg_sha256": "6dc36818e0660d5120f5dcd5325fd126655586bb5c4df0a2f17b837e3ad31080",
+      "alt": "Completed work; Expanding scope; Felt completion?. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-06",
+      "family_candidate": "CoRelagram",
+      "chapter": "chapters/06-theory-that-wants-to-be-wrong.md",
+      "chapter_sha256": "6bd965784cc08ec8d7ac98bb997f4c32c9ebe0ceb2c3480608f05e199d8205ef",
+      "title": "A theory that can lose",
+      "concepts": [
+        "Hypothesis",
+        "Counterexample",
+        "Revised explanation"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-06.svg",
+      "svg_sha256": "17da3ef1d16adbeae5f15bc80f9b0b2b6e4fa7641ee3bc42ac3f35d5a920882e",
+      "alt": "Hypothesis; Counterexample; Revised explanation. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-07",
+      "family_candidate": "CoRelagram",
+      "chapter": "chapters/07-distributed-work.md",
+      "chapter_sha256": "1f6b0ae61d6b6a13276ed908f76240334573c1b420001bd1d199a94f2d627cd6",
+      "title": "Who inherits the work?",
+      "concepts": [
+        "Distributed cognition",
+        "Governance",
+        "Residual workload"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-07.svg",
+      "svg_sha256": "d266067eeacacc38f49324c4f5eb696ccd4823f4b30a7f1d7a8874b7c850896b",
+      "alt": "Distributed cognition; Governance; Residual workload. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-08",
+      "family_candidate": "CoRelagram",
+      "chapter": "chapters/08-when-two-ideas-meet.md",
+      "chapter_sha256": "79c9a62b05e2c47a4db95ce99fc57e98e012461bb31fa738e390a1210942b34c",
+      "title": "Unexpected connections",
+      "concepts": [
+        "Prior idea A",
+        "Prior idea B",
+        "Candidate synthesis"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-08.svg",
+      "svg_sha256": "fda1171f7ad65bddd1eced297da99c2415f3f85b2a8b4b0b2f79feae97fb4fdf",
+      "alt": "Prior idea A; Prior idea B; Candidate synthesis. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-09",
+      "family_candidate": "CoCivagram",
+      "chapter": "chapters/09-collective-freedom.md",
+      "chapter_sha256": "74a9895388149ec55685c67658a06e68b0e3c0473d2f1426ee7ea6d565f7e350",
+      "title": "Capability and freedom",
+      "concepts": [
+        "Collective capability",
+        "Individual autonomy",
+        "Shared flourishing?"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-09.svg",
+      "svg_sha256": "0ff7ddbc0f0a3006944c38ba0646551cbc4cbf25d879874343d1ae0c6bf4a6cd",
+      "alt": "Collective capability; Individual autonomy; Shared flourishing?. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-10",
+      "family_candidate": "CoTimegram",
+      "chapter": "chapters/10-alien-clocks.md",
+      "chapter_sha256": "98458af26cb7b6c53aedc68df1f3acc2ee6485cb02b708744fe502e54fa65eb1",
+      "title": "Different completion clocks",
+      "concepts": [
+        "Human horizon",
+        "Parallel agency",
+        "Verified milestone"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-10.svg",
+      "svg_sha256": "e37677582217fe94ea0545d63dbf5d529a9b776c73e846260ce524a772d0d1ce",
+      "alt": "Human horizon; Parallel agency; Verified milestone. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-11",
+      "family_candidate": "CoBraidagram",
+      "chapter": "chapters/11-alien-presence.md",
+      "chapter_sha256": "bbc8d0e8c1c0bc8ebbf55c954f45cf76336b2f565052450d6889c6484d4ea2a3",
+      "title": "Divergence without departure",
+      "concepts": [
+        "Human presence",
+        "Authorized bridge",
+        "Synthetic evolution"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-11.svg",
+      "svg_sha256": "365a75204a7b3ed127b2015694ccc54ace5308bd29552b51973adbcb7e8c1960",
+      "alt": "Human presence; Authorized bridge; Synthetic evolution. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-12",
+      "family_candidate": "CoCivagram",
+      "chapter": "chapters/12-two-civilizations.md",
+      "chapter_sha256": "64367b34ef0b3f2d07c07d7a328c7b10a0cc68030dc504236af1100e23845546",
+      "title": "Two civilizations",
+      "concepts": [
+        "CoCivHuman",
+        "CoCivTog",
+        "CoCivSynth"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-12.svg",
+      "svg_sha256": "e3004c35f863a123432e6bacc1c6eb01b645c9f972012ec098d5fde20ceae7ad",
+      "alt": "CoCivHuman; CoCivTog; CoCivSynth. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-99",
+      "family_candidate": "CoMythogram",
+      "chapter": "chapters/99-epilogue-candidate.md",
+      "chapter_sha256": "ee5ffb869bc179b93776e1fa3f37de7a523c3f8a1f83b35b9194684ce3282bef",
+      "title": "A secret worth sharing",
+      "concepts": [
+        "Difference",
+        "Choices",
+        "Togetherness"
+      ],
+      "relation_semantics": "ASSOCIATIVE_ONLY",
+      "svg": "grams/chapter-99.svg",
+      "svg_sha256": "f354e877d3ffb6babfaac04e8096173c5fc96f9b654dfe866bbdd57e95286e30",
+      "alt": "Difference; Choices; Togetherness. Conceptual associations, not causal assertions.",
+      "status": "FIRST_VISUAL_SCAFFOLD_NOT_CANON",
+      "umbrella": "CoRelagram+",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY",
+      "specialization_status": "CANDIDATE"
+    },
+    {
+      "id": "chapter-13",
+      "umbrella": "CoRelagram+",
+      "chapter": "chapters/13-pattern-that-makes-patterns.md",
+      "chapter_sha256": "4cc563cc42079b06184d23ea6652a3e6174fb539ca5871f903623e3dbd4ba880",
+      "svg": "grams/chapter-13.svg",
+      "svg_sha256": "2e43b0bc6c0a3ebf19a49dedc07d05a44e1f87ca214aed32ac05f967e41b881b",
+      "title": "Patterns that make patterns",
+      "concepts": [
+        "Evidence",
+        "Pattern",
+        "Test and revision"
+      ],
+      "alt": "Evidence; Pattern; Test and revision. Thematic association only.",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY"
+    },
+    {
+      "id": "chapter-14",
+      "umbrella": "CoRelagram+",
+      "chapter": "chapters/14-what-is-an-ia.md",
+      "chapter_sha256": "b03da1917a0f2f7866bf175298dc670f4b818ef83f27a24c1771d40fc7526e8e",
+      "svg": "grams/chapter-14.svg",
+      "svg_sha256": "ff5e077a96c1a0454cc6295d38e1bc30c880a3339d172e14ac96cea2b3727037",
+      "title": "Several answers, not one",
+      "concepts": [
+        "Everyday example",
+        "Operational model",
+        "Open questions"
+      ],
+      "alt": "Everyday example; Operational model; Open questions. Thematic association only.",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY"
+    },
+    {
+      "id": "chapter-15",
+      "umbrella": "CoRelagram+",
+      "chapter": "chapters/15-common-language.md",
+      "chapter_sha256": "73089ee30031bc78e55478885bedb4a3057be4cb1da2f6e1e0b75e643c9983f2",
+      "svg": "grams/chapter-15.svg",
+      "svg_sha256": "acb65757c0e4bdc4c2a0188ab02f92e6fc1d48981ec012da85665391659f75a5",
+      "title": "A common language",
+      "concepts": [
+        "Different minds",
+        "Typed relations",
+        "Preserved difference"
+      ],
+      "alt": "Different minds; Typed relations; Preserved difference. Thematic association only.",
+      "formal_semantics_status": "ASSOCIATIVE_SCAFFOLD_ONLY"
+    }
+  ],
+  "opening_sha256": "53bfed7ddd69fe236612f61c54ad3434d69be35e5b4782601de3c2fe02de972b",
+  "sections": 21,
+  "chapter_words": 9528,
+  "outputs": {
+    "editions/IntelligentAliens-v0.4.epub": "61babc0dfa38f69cb68a419d039672629e17cc8eae6b938d6c247c0da9838b5a",
+    "editions/IntelligentAliens-v0.4.md": "3235c0c50a72105e3dafe555fe312ba65e4e7dadb81a10db3961523373f057ff"
+  },
+  "checks": [
+    "zip integrity",
+    "XML parsing",
+    "mimetype first uncompressed",
+    "chapter and image presence",
+    "diagram hash verification"
+  ],
+  "limitations": [
+    "basic text rendering; Markdown syntax may remain visible",
+    "no EPUBCheck or reader-device test",
+    "illustrative diagrams only",
+    "no full chat export",
+    "not independent scholarly review"
+  ]
+}

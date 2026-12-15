@@ -88,3 +88,16 @@ Fourteen initial associative header diagrams. Families are proposed projections,
 
 
 [CoRelagram+ architecture and qualification](CORELAGRAMS.md)
+
+## Patterns that make patterns
+
+![Evidence; Pattern; Test and revision. Thematic association only.](chapter-13.svg)
+
+## Several answers, not one
+
+![Everyday example; Operational model; Open questions. Thematic association only.](chapter-14.svg)
+
+## A common language
+
+![Different minds; Typed relations; Preserved difference. Thematic association only.](chapter-15.svg)
+
