@@ -58,3 +58,5 @@
 - [EPUB](editions/IntelligentAliens-v0.3.epub)
 - [Reading source](editions/IntelligentAliens-v0.3.md)
 - [Manifest](editions/IntelligentAliens-v0.3.manifest.json)
+
+- [The Provocative - opening verse and questions](PROVOCATIVE.md)
