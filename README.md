@@ -93,3 +93,5 @@
 - [The safe haven and the unreliable rule](chapters/21-safe-haven-unreliable-rule.md)
 
 - [The observer and the observed](chapters/22-the-observer-and-the-observed.md) - capture-first continuity and CoThunk.
+
+- [CoThunk comparative experiment](COTHUNK-EXPERIMENT.md)
