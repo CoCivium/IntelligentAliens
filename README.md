@@ -51,3 +51,5 @@
 - [The alien that never watches the clock](chapters/10-alien-clocks.md) - temporal coexistence and human-scale completion.
 
 - [The alien that never left](chapters/11-alien-presence.md) - overlapping civilizations and persistent bridges.
+
+- [Two civilizations, many bridges](chapters/12-two-civilizations.md) - comparative civilization research.
