@@ -1,0 +1,41 @@
+{
+  "edition": "v0.2-working",
+  "source_commit": "d58efd4a86c8a126838d234532f478840af2ab6b",
+  "sources": [
+    {
+      "path": "chapters/00-author-journey.md",
+      "sha256": "b4a18a1d6e066e9a73a6597c9826e531d749cd7b72fc51beadd638b14c9345ab"
+    },
+    {
+      "path": "chapters/01-four-dimensions.md",
+      "sha256": "453adbfacedfd3ce6ec7ac3d2da87ee067dca1dd068110cd5670389b5ed83fc9"
+    },
+    {
+      "path": "chapters/02-commons.md",
+      "sha256": "78e4cb56b2e0de4bff0d10a333d2c1b6d7595c1da628cfc56e7e6b6a6000854f"
+    },
+    {
+      "path": "chapters/03-regenerative-agency.md",
+      "sha256": "a79773e571cd6fe5884aa35c2c92dbc2e10436d3fc2bdfd4ed32a0bf8641bb23"
+    },
+    {
+      "path": "chapters/04-relational-intelligence.md",
+      "sha256": "322904558632b457a237d130f31149cdd9720527f3449637f90b991749cafd96"
+    },
+    {
+      "path": "chapters/05-golden-braid.md",
+      "sha256": "cdedd0d667c4bee748444c3bc24b544cfa16490c614db052cef8f64c9fe33856"
+    },
+    {
+      "path": "chapters/99-epilogue-candidate.md",
+      "sha256": "9dc43fbcd60975173571eeeccd7a7efa678ebb627a1239ea17c14d89d9fced07"
+    }
+  ],
+  "edition_sha256": "9d8618c8d7a0a753fdc7b0a3e9febf8e77162fa0ad10b559b8b981628260a641",
+  "words": 4482,
+  "limitations": [
+    "assembled not fully edited",
+    "EPUB not yet built",
+    "independent review outstanding"
+  ]
+}
