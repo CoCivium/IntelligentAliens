@@ -68,3 +68,5 @@
 - [The pattern that makes patterns](chapters/13-pattern-that-makes-patterns.md) - recursive relational architecture.
 
 - [What is an IA? Several answers, not one](chapters/14-what-is-an-ia.md) - layered reader and research architecture.
+
+- [A common language for minds that need not think alike](chapters/15-common-language.md) - CoTheoryAll cross-session fan-in.
