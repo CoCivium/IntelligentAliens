@@ -91,3 +91,5 @@
 - [The leader without a crown](chapters/20-the-leader-without-a-crown.md) - bounded FU initiative.
 
 - [The safe haven and the unreliable rule](chapters/21-safe-haven-unreliable-rule.md)
+
+- [The observer and the observed](chapters/22-the-observer-and-the-observed.md) - capture-first continuity and CoThunk.
