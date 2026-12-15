@@ -2,7 +2,9 @@
 
 Living planning projection, 15 December 2026. Chapter numbers are navigational identifiers, not permanent page numbers. Planned slots are not written chapters. The 280,000-word horizon is adjustable; no blank filler is counted as authored content.
 
-[Current portable reading manuscript v0.2](editions/IntelligentAliens-v0.2.md) | [CoArch navigation](ARCHITECTURE.md) | [Living research](LIVE.md)
+[Read the v0.4 working edition](editions/IntelligentAliens-v0.4.md) | [EPUB v0.4](https://raw.githubusercontent.com/CoCivium/IntelligentAliens/049130ee17197436a971231e16b63f8622112c09/editions/IntelligentAliens-v0.4.epub) | [Later chapter drafts 16–23](README.md#further-research-wave) | [CoArch navigation](ARCHITECTURE.md) | [Living research](LIVE.md)
+
+The fixed v0.4 edition contains chapters 00–15 and the epilogue candidate. This table below is a separate long-horizon planning scaffold, not the contents of v0.4. Earlier [v0.2 reading source](editions/IntelligentAliens-v0.2.md) remains preserved.
 
 
 ## Part 1: Origins and the human journey
