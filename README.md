@@ -5,3 +5,6 @@
 [Research roots](https://github.com/CoCivium/GluKeyCivH0) | [Criticism and contributions](https://github.com/CoCivium/IntelligentAliens/issues)
 
 [EPUB v0.1 - initial short working manuscript](editions/IntelligentAliens-v0.1.epub). Archive and XML checks passed; independent EPUBCheck and reader rendering pending.
+
+## Evolving chapters
+- [Four things we keep mistaking for one another](chapters/01-four-dimensions.md) - expanded chapter; not yet incorporated into the v0.1 EPUB.
