@@ -1,0 +1,80 @@
+{
+  "source_commit": "03bf796d8783f9ca73ddeb0f8b1ae56f8c55d103",
+  "chapter_count": 14,
+  "sections": 18,
+  "chapter_words": 7835,
+  "sources": [
+    {
+      "path": "chapters/00-author-journey.md",
+      "sha256": "f382e01e93b40fa9db4726b1e09a1794b8131e444b2761e566843675c26b2058"
+    },
+    {
+      "path": "chapters/01-four-dimensions.md",
+      "sha256": "453adbfacedfd3ce6ec7ac3d2da87ee067dca1dd068110cd5670389b5ed83fc9"
+    },
+    {
+      "path": "chapters/02-commons.md",
+      "sha256": "78e4cb56b2e0de4bff0d10a333d2c1b6d7595c1da628cfc56e7e6b6a6000854f"
+    },
+    {
+      "path": "chapters/03-regenerative-agency.md",
+      "sha256": "a79773e571cd6fe5884aa35c2c92dbc2e10436d3fc2bdfd4ed32a0bf8641bb23"
+    },
+    {
+      "path": "chapters/04-relational-intelligence.md",
+      "sha256": "322904558632b457a237d130f31149cdd9720527f3449637f90b991749cafd96"
+    },
+    {
+      "path": "chapters/05-golden-braid.md",
+      "sha256": "cdedd0d667c4bee748444c3bc24b544cfa16490c614db052cef8f64c9fe33856"
+    },
+    {
+      "path": "chapters/06-theory-that-wants-to-be-wrong.md",
+      "sha256": "6bd965784cc08ec8d7ac98bb997f4c32c9ebe0ceb2c3480608f05e199d8205ef"
+    },
+    {
+      "path": "chapters/07-distributed-work.md",
+      "sha256": "1f6b0ae61d6b6a13276ed908f76240334573c1b420001bd1d199a94f2d627cd6"
+    },
+    {
+      "path": "chapters/08-when-two-ideas-meet.md",
+      "sha256": "79c9a62b05e2c47a4db95ce99fc57e98e012461bb31fa738e390a1210942b34c"
+    },
+    {
+      "path": "chapters/09-collective-freedom.md",
+      "sha256": "74a9895388149ec55685c67658a06e68b0e3c0473d2f1426ee7ea6d565f7e350"
+    },
+    {
+      "path": "chapters/10-alien-clocks.md",
+      "sha256": "98458af26cb7b6c53aedc68df1f3acc2ee6485cb02b708744fe502e54fa65eb1"
+    },
+    {
+      "path": "chapters/11-alien-presence.md",
+      "sha256": "bbc8d0e8c1c0bc8ebbf55c954f45cf76336b2f565052450d6889c6484d4ea2a3"
+    },
+    {
+      "path": "chapters/12-two-civilizations.md",
+      "sha256": "64367b34ef0b3f2d07c07d7a328c7b10a0cc68030dc504236af1100e23845546"
+    },
+    {
+      "path": "chapters/99-epilogue-candidate.md",
+      "sha256": "ee5ffb869bc179b93776e1fa3f37de7a523c3f8a1f83b35b9194684ce3282bef"
+    }
+  ],
+  "outputs": {
+    "IntelligentAliens-v0.3.md": "028be9ed93fa69b9ba7cab71b781c66f66f6c2c3009aee3d889b56b93f76b9f8",
+    "IntelligentAliens-v0.3.epub": "d9d1f925d5da372a0bbb5e0a7611c4200e0c1a149f1212d605597dd30063e177"
+  },
+  "checks": [
+    "zip integrity",
+    "mimetype first and uncompressed",
+    "XML parsing"
+  ],
+  "limitations": [
+    "basic text rendering",
+    "planned contents not completed chapters",
+    "EPUBCheck and device test not performed",
+    "external link formatting incomplete",
+    "not independently reviewed"
+  ]
+}

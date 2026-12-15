@@ -53,3 +53,8 @@
 - [The alien that never left](chapters/11-alien-presence.md) - overlapping civilizations and persistent bridges.
 
 - [Two civilizations, many bridges](chapters/12-two-civilizations.md) - comparative civilization research.
+
+## Portable working edition v0.3
+- [EPUB](editions/IntelligentAliens-v0.3.epub)
+- [Reading source](editions/IntelligentAliens-v0.3.md)
+- [Manifest](editions/IntelligentAliens-v0.3.manifest.json)
