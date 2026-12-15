@@ -89,3 +89,5 @@
 - [Five candidate mathematical rickurve mechanisms](RICKURVE-MECHANISMS.md)
 
 - [The leader without a crown](chapters/20-the-leader-without-a-crown.md) - bounded FU initiative.
+
+- [The safe haven and the unreliable rule](chapters/21-safe-haven-unreliable-rule.md)
