@@ -12,3 +12,8 @@
 - [The intelligence that lives between things](chapters/02-commons.md) - expanded commons and continuity chapter.
 
 - [The difference between doing and enabling](chapters/03-regenerative-agency.md) - leverage, optionality and recursive agency.
+
+## Editorial evolution
+- [Themes and living assets](EDITORIAL.md)
+- [A secret worth sharing - epilogue candidate](chapters/99-epilogue-candidate.md)
+- [Candidate machine-readable book object](book-object.json)

@@ -1,0 +1,49 @@
+{
+  "schema": "CoObject.book.candidate.v0.1",
+  "status": "PROPOSED_NOT_CANON",
+  "id": "IntelligentAliens",
+  "source": "BOOK.md",
+  "relations": {
+    "research": "https://github.com/CoCivium/GluKeyCivH0",
+    "editorial": "EDITORIAL.md",
+    "epilogue": "chapters/99-epilogue-candidate.md"
+  },
+  "CoJustify": {
+    "purpose": "Readable and challengeable nonfiction",
+    "criteria": [
+      "source fidelity",
+      "clarity",
+      "counterarguments",
+      "accessibility",
+      "risk",
+      "reader effort"
+    ],
+    "evaluation": "not yet independently evaluated"
+  },
+  "CoCTA": {
+    "action": "read, critique or propose a revision",
+    "authority": "reader-controlled; no automatic execution",
+    "evidence": "edition, passage, reason and sources",
+    "rollback": "preserve predecessor"
+  },
+  "CoMetaTrainables": {
+    "candidate_tasks": [
+      "identify unsupported claims",
+      "compare alternative explanations",
+      "improve accessibility",
+      "test mathematical examples"
+    ],
+    "training_status": "NOT_TRAINED",
+    "requirements": [
+      "lawful licensing",
+      "consent where required",
+      "evaluation data",
+      "reproducible runs"
+    ]
+  },
+  "nonclaims": [
+    "not canonical schema",
+    "not complete corpus",
+    "not autonomous runtime"
+  ]
+}
