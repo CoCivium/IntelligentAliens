@@ -34,3 +34,5 @@
 ## Thousand-page architecture
 - [How to travel through this living book](ARCHITECTURE.md)
 - [Machine-readable chapter scaffold](chapter-scaffold.json)
+
+- [Traditional table of contents, including planned chapters](CONTENTS.md)
