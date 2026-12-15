@@ -87,3 +87,5 @@
 - [CoRickurve research atlas](RICKURVE-ATLAS.md) - 100 candidate categories.
 
 - [Five candidate mathematical rickurve mechanisms](RICKURVE-MECHANISMS.md)
+
+- [The leader without a crown](chapters/20-the-leader-without-a-crown.md) - bounded FU initiative.
