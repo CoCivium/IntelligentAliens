@@ -23,3 +23,6 @@
 - [The spaces between the memories](chapters/04-relational-intelligence.md) - relational growth, substrates and speculative futures.
 
 - [The finish line that learned to run](chapters/05-golden-braid.md) - Golden Braid, rickurves and human participation.
+
+- [Beyond the book: living research doorways](LIVE.md)
+- [Candidate live-surface registry](live-surfaces.json)

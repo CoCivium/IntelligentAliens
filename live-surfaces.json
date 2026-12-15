@@ -1,0 +1,41 @@
+{
+  "schema": "CoBook.live-surfaces.candidate.v0.1",
+  "policy": "Optional external navigation; stable offline edition remains complete; live contents do not inherit authority.",
+  "surfaces": [
+    {
+      "id": "book",
+      "url": "https://github.com/CoCivium/IntelligentAliens",
+      "role": "living manuscript and editions",
+      "state": "public_repository_previously_verified"
+    },
+    {
+      "id": "research",
+      "url": "https://github.com/CoCivium/GluKeyCivH0",
+      "role": "research companions and hypotheses",
+      "state": "public_repository_previously_verified"
+    },
+    {
+      "id": "agency-diagrams",
+      "url": "https://github.com/CoCivium/GluKeyCivH0/blob/main/CORELAGRAMS.md",
+      "role": "candidate graphical agency semantics",
+      "state": "previously_published"
+    },
+    {
+      "id": "godspawn",
+      "url": "https://godspawn.org",
+      "role": "intended fiction and nonfiction companion doorway",
+      "state": "current_deployment_unverified"
+    }
+  ],
+  "future_adapters": [
+    "GitLab",
+    "independent nodes",
+    "research websites",
+    "interactive models",
+    "public archives"
+  ],
+  "nonclaims": [
+    "future adapters not deployed by this change",
+    "no current live endpoint audit"
+  ]
+}
