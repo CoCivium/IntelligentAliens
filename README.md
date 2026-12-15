@@ -85,3 +85,5 @@
 - [The burden of remembering everything](chapters/19-the-burden-of-remembering.md)
 
 - [CoRickurve research atlas](RICKURVE-ATLAS.md) - 100 candidate categories.
+
+- [Five candidate mathematical rickurve mechanisms](RICKURVE-MECHANISMS.md)
