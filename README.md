@@ -30,3 +30,7 @@
 ## Working reading edition v0.2
 - [Consolidated manuscript](editions/IntelligentAliens-v0.2.md)
 - [Source manifest](editions/IntelligentAliens-v0.2.manifest.json)
+
+## Thousand-page architecture
+- [How to travel through this living book](ARCHITECTURE.md)
+- [Machine-readable chapter scaffold](chapter-scaffold.json)

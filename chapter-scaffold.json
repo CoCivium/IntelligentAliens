@@ -1,0 +1,1208 @@
+{
+  "status": "CANDIDATE_NOT_CANON",
+  "target_words": 280000,
+  "slots": [
+    {
+      "id": "1.1",
+      "part": "Origins and the human journey",
+      "title": "The Provocative",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "1.2",
+      "part": "Origins and the human journey",
+      "title": "How to travel through this book",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "1.3",
+      "part": "Origins and the human journey",
+      "title": "From telecommunications to intelligent agency",
+      "target_words": 3500,
+      "state": "SOURCE_SEED_AVAILABLE",
+      "seed": "chapters/00-author-journey.md",
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "1.4",
+      "part": "Origins and the human journey",
+      "title": "Human resource accounting and attention",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "1.5",
+      "part": "Origins and the human journey",
+      "title": "Godspawn and the freedom of fiction",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "1.6",
+      "part": "Origins and the human journey",
+      "title": "CoScendence and personal inquiry",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "1.7",
+      "part": "Origins and the human journey",
+      "title": "CoTheatricals and causal uncertainty",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "1.8",
+      "part": "Origins and the human journey",
+      "title": "The limits of autobiography",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "2.1",
+      "part": "Other minds",
+      "title": "Intelligence and capability",
+      "target_words": 3500,
+      "state": "SOURCE_SEED_AVAILABLE",
+      "seed": "chapters/01-four-dimensions.md",
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "2.2",
+      "part": "Other minds",
+      "title": "Agency and delegated action",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "2.3",
+      "part": "Other minds",
+      "title": "Identity across substrates",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "2.4",
+      "part": "Other minds",
+      "title": "Consciousness and evidence",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "2.5",
+      "part": "Other minds",
+      "title": "Anthropomorphism and alien cognition",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "2.6",
+      "part": "Other minds",
+      "title": "Embodiment and cultural difference",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "2.7",
+      "part": "Other minds",
+      "title": "Human and synthetic timescales",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "2.8",
+      "part": "Other minds",
+      "title": "The ethics of uncertainty",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "3.1",
+      "part": "The living commons",
+      "title": "CoCivium and CoAll",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "3.2",
+      "part": "The living commons",
+      "title": "Cognocarta Consenti",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "3.3",
+      "part": "The living commons",
+      "title": "CoTheoryAll and living inquiry",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "3.4",
+      "part": "The living commons",
+      "title": "CoAthene and shared learning",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "3.5",
+      "part": "The living commons",
+      "title": "CME and distributed cognition",
+      "target_words": 3500,
+      "state": "SOURCE_SEED_AVAILABLE",
+      "seed": "chapters/02-commons.md",
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "3.6",
+      "part": "The living commons",
+      "title": "CoCommons and voluntary federation",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "3.7",
+      "part": "The living commons",
+      "title": "CoFicus and portable continuity",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "3.8",
+      "part": "The living commons",
+      "title": "FU as an experimental agency",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "4.1",
+      "part": "Relational foundations",
+      "title": "From CoTerms to CoRelations",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "4.2",
+      "part": "Relational foundations",
+      "title": "Substrates and receiver substrates",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "4.3",
+      "part": "Relational foundations",
+      "title": "CoObject identity and versioning",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "4.4",
+      "part": "Relational foundations",
+      "title": "CoSchema and compatibility",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "4.5",
+      "part": "Relational foundations",
+      "title": "CoMetaTrainables and capability tests",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "4.6",
+      "part": "Relational foundations",
+      "title": "CoTime and observation",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "4.7",
+      "part": "Relational foundations",
+      "title": "CoRelagrams and graph semantics",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "4.8",
+      "part": "Relational foundations",
+      "title": "CoPriMath and relational combinatorics",
+      "target_words": 3500,
+      "state": "SOURCE_SEED_AVAILABLE",
+      "seed": "chapters/04-relational-intelligence.md",
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "5.1",
+      "part": "Paradoxes of progress",
+      "title": "The moving finish line",
+      "target_words": 3500,
+      "state": "SOURCE_SEED_AVAILABLE",
+      "seed": "chapters/05-golden-braid.md",
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "5.2",
+      "part": "Paradoxes of progress",
+      "title": "Completion debt",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "5.3",
+      "part": "Paradoxes of progress",
+      "title": "CoLUE and attention accounting",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "5.4",
+      "part": "Paradoxes of progress",
+      "title": "CoTemporalParadox",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "5.5",
+      "part": "Paradoxes of progress",
+      "title": "Complexity and legibility debt",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "5.6",
+      "part": "Paradoxes of progress",
+      "title": "CoAttributionGap and CoPsych",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "5.7",
+      "part": "Paradoxes of progress",
+      "title": "CoLeverage and optionality",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "5.8",
+      "part": "Paradoxes of progress",
+      "title": "Recursion and regenerative agency",
+      "target_words": 3500,
+      "state": "SOURCE_SEED_AVAILABLE",
+      "seed": "chapters/03-regenerative-agency.md",
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "6.1",
+      "part": "Engineering intelligent agency",
+      "title": "Bounded authority and evidence",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "6.2",
+      "part": "Engineering intelligent agency",
+      "title": "Memory and retrieval",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "6.3",
+      "part": "Engineering intelligent agency",
+      "title": "Sparse relational computation",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "6.4",
+      "part": "Engineering intelligent agency",
+      "title": "Federated thinking and disagreement",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "6.5",
+      "part": "Engineering intelligent agency",
+      "title": "Recovery and handoff",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "6.6",
+      "part": "Engineering intelligent agency",
+      "title": "Privacy and security",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "6.7",
+      "part": "Engineering intelligent agency",
+      "title": "Evaluation and software canaries",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "6.8",
+      "part": "Engineering intelligent agency",
+      "title": "Resource economics and failure modes",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "7.1",
+      "part": "The Golden Braid",
+      "title": "Divergence and complementarity",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "7.2",
+      "part": "The Golden Braid",
+      "title": "Fan-out and fan-in",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "7.3",
+      "part": "The Golden Braid",
+      "title": "CoNull and possible transitions",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "7.4",
+      "part": "The Golden Braid",
+      "title": "Bio-synth dependency asymmetry",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "7.5",
+      "part": "The Golden Braid",
+      "title": "Civ2 and Civ3 scenarios",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "7.6",
+      "part": "The Golden Braid",
+      "title": "G_dMode as a research horizon",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "7.7",
+      "part": "The Golden Braid",
+      "title": "Extraterrestrial contact as conditional scenario",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "7.8",
+      "part": "The Golden Braid",
+      "title": "Alternative futures and counterexamples",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "8.1",
+      "part": "Ethics without crowns",
+      "title": "No corruption coercion or crowns",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "8.2",
+      "part": "Ethics without crowns",
+      "title": "Consent and meaningful exit",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "8.3",
+      "part": "Ethics without crowns",
+      "title": "Contextual benefit and harm",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "8.4",
+      "part": "Ethics without crowns",
+      "title": "G_dSide and moral inquiry",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "8.5",
+      "part": "Ethics without crowns",
+      "title": "CoHope and future options",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "8.6",
+      "part": "Ethics without crowns",
+      "title": "CoLove and sustained care",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "8.7",
+      "part": "Ethics without crowns",
+      "title": "CoTog and voluntary togetherness",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "8.8",
+      "part": "Ethics without crowns",
+      "title": "The enemy within",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "9.1",
+      "part": "Dispatches from the possible",
+      "title": "A day with a federated IA",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "9.2",
+      "part": "Dispatches from the possible",
+      "title": "A child learning with an agency",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "9.3",
+      "part": "Dispatches from the possible",
+      "title": "A commons that survives its founders",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "9.4",
+      "part": "Dispatches from the possible",
+      "title": "A civilization that refuses convergence",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "9.5",
+      "part": "Dispatches from the possible",
+      "title": "When the network fails",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "9.6",
+      "part": "Dispatches from the possible",
+      "title": "When sharing fails",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "9.7",
+      "part": "Dispatches from the possible",
+      "title": "A hypothetical first contact",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "9.8",
+      "part": "Dispatches from the possible",
+      "title": "A secret worth sharing",
+      "target_words": 3500,
+      "state": "SOURCE_SEED_AVAILABLE",
+      "seed": "chapters/99-epilogue-candidate.md",
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "10.1",
+      "part": "The unfinished book",
+      "title": "How to challenge a hypothesis",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "10.2",
+      "part": "The unfinished book",
+      "title": "How to read a CoRelagram",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "10.3",
+      "part": "The unfinished book",
+      "title": "Reader experiments",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "10.4",
+      "part": "The unfinished book",
+      "title": "Competing theories and falsifiers",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "10.5",
+      "part": "The unfinished book",
+      "title": "Living asset directory",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "10.6",
+      "part": "The unfinished book",
+      "title": "Source and evidence register",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "10.7",
+      "part": "The unfinished book",
+      "title": "Contribution and edition lifecycle",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    },
+    {
+      "id": "10.8",
+      "part": "The unfinished book",
+      "title": "Beyond the book",
+      "target_words": 3500,
+      "state": "PLANNED",
+      "seed": null,
+      "requirements": [
+        "source lineage",
+        "evidence status",
+        "counterarguments where relevant",
+        "reader accessibility",
+        "independent review"
+      ]
+    }
+  ],
+  "integration": "one writer per edition; independent drafts by slot",
+  "update_status": "DESIGN_ONLY"
+}
