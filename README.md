@@ -1,6 +1,15 @@
 # AI, IA and Intelligent Aliens
 
-[Read the initial working manuscript](BOOK.md). A living nonfiction project, distinct from Godspawn fiction. Version 0.1 is a short foundation, not a finished full-length book.
+A living nonfiction project by rick Ballard, with AI-assisted editorial contributions, distinct from Godspawn fiction. Working drafts, not a completed book.
+
+## Start reading
+
+- [Read the v0.4 working edition online](editions/IntelligentAliens-v0.4.md).
+- [Open or save the v0.4 EPUB](https://raw.githubusercontent.com/CoCivium/IntelligentAliens/049130ee17197436a971231e16b63f8622112c09/editions/IntelligentAliens-v0.4.epub) in an EPUB reader. This fixed edition contains numbered chapter drafts 00–15 and the epilogue candidate, with illustrations and front matter. [Edition manifest](editions/IntelligentAliens-v0.4.manifest.json).
+- [Continue with later chapter drafts 16–23](#further-research-wave). These are not yet part of v0.4.
+- [Traditional planning contents](CONTENTS.md) and [editorial direction](SUCCESSOR-20261215.md).
+
+Earlier versions remain available below. [Initial working manuscript v0.1](BOOK.md) is the shorter foundation.
 
 [Research roots](https://github.com/CoCivium/GluKeyCivH0) | [Criticism and contributions](https://github.com/CoCivium/IntelligentAliens/issues)
 
