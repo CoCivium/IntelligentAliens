@@ -95,3 +95,5 @@
 - [The observer and the observed](chapters/22-the-observer-and-the-observed.md) - capture-first continuity and CoThunk.
 
 - [CoThunk comparative experiment](COTHUNK-EXPERIMENT.md)
+
+- [Building the alien we hope to understand](chapters/23-building-the-alien.md) - FU as an experimental nonfiction narrative.
