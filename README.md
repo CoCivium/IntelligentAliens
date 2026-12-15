@@ -81,3 +81,5 @@
 - [The cost of being needed](chapters/16-the-cost-of-being-needed.md)
 - [Civilizations that can afford to be wrong](chapters/17-civilizations-that-can-be-wrong.md)
 - [The value of what we do not yet need](chapters/18-the-value-of-the-unused.md)
+
+- [The burden of remembering everything](chapters/19-the-burden-of-remembering.md)
