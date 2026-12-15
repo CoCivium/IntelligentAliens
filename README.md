@@ -66,3 +66,5 @@
 - [Chapter visual scaffold](grams/README.md)
 
 - [The pattern that makes patterns](chapters/13-pattern-that-makes-patterns.md) - recursive relational architecture.
+
+- [What is an IA? Several answers, not one](chapters/14-what-is-an-ia.md) - layered reader and research architecture.

@@ -1,0 +1,25 @@
+{
+  "status": "PUBLIC_CANDIDATE_HANDOFF",
+  "source_commit": "5944b39284b5d592e5ae2f13a6d5236c0c3fbb36",
+  "chapter": "chapters/14-what-is-an-ia.md",
+  "chapter_sha256": "b03da1917a0f2f7866bf175298dc670f4b818ef83f27a24c1771d40fc7526e8e",
+  "prior_pattern_chapter": "chapters/13-pattern-that-makes-patterns.md",
+  "opening": "PROVOCATIVE.md",
+  "diagram_architecture": "grams/CORELAGRAMS.md",
+  "stable_edition": "editions/IntelligentAliens-v0.3.epub",
+  "rails": [
+    "historical recovery",
+    "scholarly review",
+    "audience-specific examples",
+    "typed semantic projections",
+    "CoRelagram evolution",
+    "reader testing",
+    "portable edition integration"
+  ],
+  "limits": [
+    "no autonomous receiver ACK",
+    "no canon claim",
+    "no comprehensive session drainage",
+    "no synthetic sentience claim"
+  ]
+}
