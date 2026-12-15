@@ -97,3 +97,6 @@
 - [CoThunk comparative experiment](COTHUNK-EXPERIMENT.md)
 
 - [Building the alien we hope to understand](chapters/23-building-the-alien.md) - FU as an experimental nonfiction narrative.
+
+- [Authorial voice and reader experience](AUTHORIAL-VOICE.md)
+- [A footnote to power](FOOTNOTE-TO-POWER.md)
