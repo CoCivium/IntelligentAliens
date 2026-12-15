@@ -100,3 +100,5 @@
 
 - [Authorial voice and reader experience](AUTHORIAL-VOICE.md)
 - [A footnote to power](FOOTNOTE-TO-POWER.md)
+
+- [Book succession and editorial direction](SUCCESSOR-20261215.md)

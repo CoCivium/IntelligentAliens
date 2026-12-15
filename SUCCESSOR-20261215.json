@@ -1,0 +1,136 @@
+{
+  "source_commit": "6a5e100b7f689441f63d4f9aa74f523b4f5796d3",
+  "status": "PUBLIC_CONTINUATION_POINTER",
+  "proposed_successor": "CoConnect261215",
+  "chapters": [
+    {
+      "path": "chapters/00-author-journey.md",
+      "sha256": "f382e01e93b40fa9db4726b1e09a1794b8131e444b2761e566843675c26b2058",
+      "words": 499
+    },
+    {
+      "path": "chapters/01-four-dimensions.md",
+      "sha256": "453adbfacedfd3ce6ec7ac3d2da87ee067dca1dd068110cd5670389b5ed83fc9",
+      "words": 694
+    },
+    {
+      "path": "chapters/02-commons.md",
+      "sha256": "78e4cb56b2e0de4bff0d10a333d2c1b6d7595c1da628cfc56e7e6b6a6000854f",
+      "words": 665
+    },
+    {
+      "path": "chapters/03-regenerative-agency.md",
+      "sha256": "a79773e571cd6fe5884aa35c2c92dbc2e10436d3fc2bdfd4ed32a0bf8641bb23",
+      "words": 684
+    },
+    {
+      "path": "chapters/04-relational-intelligence.md",
+      "sha256": "322904558632b457a237d130f31149cdd9720527f3449637f90b991749cafd96",
+      "words": 611
+    },
+    {
+      "path": "chapters/05-golden-braid.md",
+      "sha256": "cdedd0d667c4bee748444c3bc24b544cfa16490c614db052cef8f64c9fe33856",
+      "words": 678
+    },
+    {
+      "path": "chapters/06-theory-that-wants-to-be-wrong.md",
+      "sha256": "6bd965784cc08ec8d7ac98bb997f4c32c9ebe0ceb2c3480608f05e199d8205ef",
+      "words": 465
+    },
+    {
+      "path": "chapters/07-distributed-work.md",
+      "sha256": "1f6b0ae61d6b6a13276ed908f76240334573c1b420001bd1d199a94f2d627cd6",
+      "words": 374
+    },
+    {
+      "path": "chapters/08-when-two-ideas-meet.md",
+      "sha256": "79c9a62b05e2c47a4db95ce99fc57e98e012461bb31fa738e390a1210942b34c",
+      "words": 477
+    },
+    {
+      "path": "chapters/09-collective-freedom.md",
+      "sha256": "74a9895388149ec55685c67658a06e68b0e3c0473d2f1426ee7ea6d565f7e350",
+      "words": 465
+    },
+    {
+      "path": "chapters/10-alien-clocks.md",
+      "sha256": "98458af26cb7b6c53aedc68df1f3acc2ee6485cb02b708744fe502e54fa65eb1",
+      "words": 691
+    },
+    {
+      "path": "chapters/11-alien-presence.md",
+      "sha256": "bbc8d0e8c1c0bc8ebbf55c954f45cf76336b2f565052450d6889c6484d4ea2a3",
+      "words": 517
+    },
+    {
+      "path": "chapters/12-two-civilizations.md",
+      "sha256": "64367b34ef0b3f2d07c07d7a328c7b10a0cc68030dc504236af1100e23845546",
+      "words": 537
+    },
+    {
+      "path": "chapters/13-pattern-that-makes-patterns.md",
+      "sha256": "4cc563cc42079b06184d23ea6652a3e6174fb539ca5871f903623e3dbd4ba880",
+      "words": 567
+    },
+    {
+      "path": "chapters/14-what-is-an-ia.md",
+      "sha256": "b03da1917a0f2f7866bf175298dc670f4b818ef83f27a24c1771d40fc7526e8e",
+      "words": 669
+    },
+    {
+      "path": "chapters/15-common-language.md",
+      "sha256": "73089ee30031bc78e55478885bedb4a3057be4cb1da2f6e1e0b75e643c9983f2",
+      "words": 457
+    },
+    {
+      "path": "chapters/16-the-cost-of-being-needed.md",
+      "sha256": "8f81cf7346c3fa339af310b3035a18b2564372d815fc8d25be12767be00d0d91",
+      "words": 261
+    },
+    {
+      "path": "chapters/17-civilizations-that-can-be-wrong.md",
+      "sha256": "22cdfdc98549a6b771e4cd63c1c2509749babb2e650fa23980cf56cc8d91b02c",
+      "words": 287
+    },
+    {
+      "path": "chapters/18-the-value-of-the-unused.md",
+      "sha256": "ebc2cf7098811c68de3622b2190b529adb16e9d6d9dffe63803c946a20bd71e6",
+      "words": 263
+    },
+    {
+      "path": "chapters/19-the-burden-of-remembering.md",
+      "sha256": "73430173446b2964fe6463e35f9548a58e58e18403cd1ac637b212bfe248ee90",
+      "words": 279
+    },
+    {
+      "path": "chapters/20-the-leader-without-a-crown.md",
+      "sha256": "ace4cc0d24d70103ba32f051de03849711ff06d396cec9d1780f724fb0176be0",
+      "words": 351
+    },
+    {
+      "path": "chapters/21-safe-haven-unreliable-rule.md",
+      "sha256": "2cbfa5659f008e7f16dcb64407d501cf63d91ac86dae89901ce1de21e13ce3b4",
+      "words": 454
+    },
+    {
+      "path": "chapters/22-the-observer-and-the-observed.md",
+      "sha256": "9c77d56b6450df8a5713af19a6c8554924af00b70ca74ccd8231c8a30e9c0a74",
+      "words": 441
+    },
+    {
+      "path": "chapters/23-building-the-alien.md",
+      "sha256": "40287222eb4565dd184ae8031202b984ba425f1252df78e642024664047b53b1",
+      "words": 478
+    },
+    {
+      "path": "chapters/99-epilogue-candidate.md",
+      "sha256": "ee5ffb869bc179b93776e1fa3f37de7a523c3f8a1f83b35b9194684ce3282bef",
+      "words": 478
+    }
+  ],
+  "chapter_words": 12342,
+  "editorial_direction": "SUCCESSOR-20261215.md",
+  "receiver_ack": false,
+  "prior_fixed_edition": "editions/IntelligentAliens-v0.4.epub"
+}
