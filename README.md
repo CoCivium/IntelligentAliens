@@ -17,3 +17,5 @@
 - [Themes and living assets](EDITORIAL.md)
 - [A secret worth sharing - epilogue candidate](chapters/99-epilogue-candidate.md)
 - [Candidate machine-readable book object](book-object.json)
+
+- [Author journey - biographical interlude](chapters/00-author-journey.md)
