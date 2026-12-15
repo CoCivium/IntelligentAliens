@@ -39,3 +39,5 @@
 
 - [Editorial conventions](STYLE.md)
 - [80 candidate parallel work packets](work-packets.json)
+
+- [A theory that wants to be wrong](chapters/06-theory-that-wants-to-be-wrong.md) - CoTheoryAll and living inquiry.
