@@ -19,3 +19,5 @@
 - [Candidate machine-readable book object](book-object.json)
 
 - [Author journey - biographical interlude](chapters/00-author-journey.md)
+
+- [The spaces between the memories](chapters/04-relational-intelligence.md) - relational growth, substrates and speculative futures.
