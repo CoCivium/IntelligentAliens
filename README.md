@@ -47,3 +47,5 @@
 - [When two ideas meet](chapters/08-when-two-ideas-meet.md) - CoAhah and disciplined creative recombination.
 
 - [A civilization clever enough to set us free](chapters/09-collective-freedom.md)
+
+- [The alien that never watches the clock](chapters/10-alien-clocks.md) - temporal coexistence and human-scale completion.
