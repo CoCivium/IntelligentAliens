@@ -2,6 +2,8 @@
 
 A living nonfiction project by rick Ballard, with AI-assisted editorial contributions, distinct from Godspawn fiction. Working drafts, not a completed book.
 
+**Terminology note:** In the newer chapters, IA means Intelligent Alien: an invitation to investigate intelligence without assuming a human-like mind.  Earlier chapters and immutable editions use the project-specific phrase “intelligent agency” for a proposed relational and operational architecture.  Those historical versions remain preserved; neither phrase establishes consciousness.
+
 ## Start reading
 
 - [New introduction candidate: And we, what shall we be?](frontmatter/introduction-and-we-what-shall-we-be.md) (published-source adaptation; not yet in the fixed EPUB).
