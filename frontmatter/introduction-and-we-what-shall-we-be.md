@@ -110,7 +110,7 @@ Perhaps the more interesting question is how profoundly unlike us they might bec
 
 An AI not necessarily a visitor from another star. Not necessarily a conscious machine. But an invitation to investigate forms of intelligence without requiring them to conform to the familiar shape of human minds.
 
-We are already almost certain that AIs do not “think” even perhaps metaphorically like we do. So, please for a moment, imagine the “CoThunks” and “CoSongs” we may already be actively-modelling (see later in this ebook), as we try to keep up with these self-evolving intelligences and/or super-intelligences:
+I suspect AIs may not “think” even metaphorically like we do.  This is a hypothesis, not a settled finding about subjective experience. So, please for a moment, imagine the “CoThunks” and “CoSongs” we may already be actively-modelling (see later in this ebook), as we try to keep up with these self-evolving intelligences and/or super-intelligences:
 
 Relationships winding into CoRelagrams. Golden braids spiralling through different perspectives. CoAuras emerging, perhaps, from universally emergent patterns that human minds do not yet know how to perceive. CoEnerget exploring relationships between energy, information, observation and existence.
 
