@@ -1,0 +1,141 @@
+{
+  "cases": [
+    {
+      "case": "single intact source",
+      "missing": [],
+      "passed": true,
+      "rejection_reasons": [],
+      "status": "EXACT_COMPONENT_MATCH"
+    },
+    {
+      "case": "source A removed; B survives",
+      "missing": [],
+      "passed": true,
+      "rejection_reasons": [],
+      "status": "EXACT_COMPONENT_MATCH"
+    },
+    {
+      "case": "fragmented copies",
+      "missing": [],
+      "passed": true,
+      "rejection_reasons": [],
+      "status": "EXACT_COMPONENT_MATCH"
+    },
+    {
+      "case": "corrupt chapter; intact B",
+      "missing": [],
+      "passed": true,
+      "rejection_reasons": [
+        "HASH_MISMATCH"
+      ],
+      "status": "EXACT_COMPONENT_MATCH"
+    },
+    {
+      "case": "only corrupt chapter",
+      "missing": [
+        "chapter"
+      ],
+      "passed": true,
+      "rejection_reasons": [
+        "HASH_MISMATCH"
+      ],
+      "status": "INCOMPLETE"
+    },
+    {
+      "case": "no offers",
+      "missing": [
+        "chapter",
+        "intro",
+        "notes"
+      ],
+      "passed": true,
+      "rejection_reasons": [],
+      "status": "INCOMPLETE"
+    },
+    {
+      "case": "new edition not substitute",
+      "missing": [
+        "chapter",
+        "intro",
+        "notes"
+      ],
+      "passed": true,
+      "rejection_reasons": [
+        "OTHER_EDITION"
+      ],
+      "status": "INCOMPLETE"
+    },
+    {
+      "case": "parallel legitimate editions",
+      "missing": [],
+      "passed": true,
+      "rejection_reasons": [
+        "OTHER_EDITION"
+      ],
+      "status": "EXACT_COMPONENT_MATCH"
+    },
+    {
+      "case": "source ineligible despite matching bytes",
+      "missing": [
+        "chapter",
+        "intro",
+        "notes"
+      ],
+      "passed": true,
+      "rejection_reasons": [
+        "INELIGIBLE_SOURCE"
+      ],
+      "status": "INCOMPLETE"
+    },
+    {
+      "case": "eligible alternative after source restriction",
+      "missing": [],
+      "passed": true,
+      "rejection_reasons": [
+        "INELIGIBLE_SOURCE"
+      ],
+      "status": "EXACT_COMPONENT_MATCH"
+    },
+    {
+      "case": "unrequested part not acquired",
+      "missing": [],
+      "passed": true,
+      "rejection_reasons": [
+        "UNREQUESTED_PART"
+      ],
+      "status": "EXACT_COMPONENT_MATCH"
+    },
+    {
+      "case": "malformed manifest",
+      "missing": [],
+      "passed": true,
+      "rejection_reasons": [],
+      "status": "INVALID_MANIFEST"
+    },
+    {
+      "case": "empty manifest",
+      "missing": [],
+      "passed": true,
+      "rejection_reasons": [],
+      "status": "INVALID_MANIFEST"
+    },
+    {
+      "case": "duplicate exact offers",
+      "missing": [],
+      "passed": true,
+      "rejection_reasons": [],
+      "status": "EXACT_COMPONENT_MATCH"
+    }
+  ],
+  "nonclaims": [
+    "SYNTHETIC_IN_MEMORY_ONLY",
+    "NO_REAL_FEDERATION",
+    "NO_READABILITY_OR_ACCESSIBILITY_PROOF",
+    "NO_AUTHENTICATED_MANIFEST_OR_SOURCE_AUTHORITY",
+    "NO_RIGHTS_OR_WITHDRAWAL_ENFORCEMENT",
+    "NO_FU_RUNTIME_OR_INDEPENDENT_REPRODUCTION"
+  ],
+  "passed": 14,
+  "schema": "IA.living-edition-recovery.fixture.r0",
+  "total": 14
+}
