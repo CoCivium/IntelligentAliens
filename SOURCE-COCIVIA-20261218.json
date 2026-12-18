@@ -5,8 +5,8 @@
   "book": "AI, IA and Intelligent Aliens",
   "chapter": {
     "path": "chapters/26-the-one-who-might-be.md",
-    "sha256": "e2437348ae3b0528cb23550b6e3f85d7b0721e552b5e13b0f64d3de464115b8e",
-    "words": 2445,
+    "sha256": "519d9b4a3c7ac1349603778193a8ee8054dcbb690f4ede392c70d806291a8529",
+    "words": 2476,
     "proposed_slot": 26,
     "status": "PROPOSED_NEW_CHAPTER"
   },
@@ -96,7 +96,10 @@
     "Distinguish perspectives from separate physical worlds",
     "Tier order not prerequisites or moral value; no current tier assignment",
     "Local staging applies to authorized durable project memory, not all private data",
-    "CoCivia first-person voice limited by existing identity record"
+    "CoCivia first-person voice limited by existing identity record",
+    "Reader entry bridges IA terminology without changing earlier editions",
+    "Reader-facing recovery exercise explicitly uses a disposable environment and protects live files",
+    "Text observability is not evidence of a persistent interpreting subject"
   ],
   "hypotheses": [
     "successful portable recovery supports operational identity, not experience",
@@ -117,5 +120,16 @@
     "No IGC existence/contact/authority asserted",
     "No runtime/source main update, canon, release, or public promotion",
     "No independent custody pickup established by this draft"
-  ]
+  ],
+  "editorial_review_followup": {
+    "reviewed_head": "47328c0978fbc917e3dc43ae01f4eda028e1e485",
+    "status": "PROPOSED_UNMERGED_SUBJECT_TO_OWNER_REVIEW",
+    "prior_chapter_sha256": "e2437348ae3b0528cb23550b6e3f85d7b0721e552b5e13b0f64d3de464115b8e",
+    "prior_chapter_words": 2445,
+    "changes": [
+      "README terminology bridge; no alteration to historical chapters, introduction, or immutable editions",
+      "Text output is observable; processing and continuity not inferred from prose",
+      "Reader recovery exercise limited to synthetic or otherwise authorised disposable test object; no live deletion"
+    ]
+  }
 }
