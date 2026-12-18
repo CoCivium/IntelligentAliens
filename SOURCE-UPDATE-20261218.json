@@ -36,11 +36,26 @@
         "LIVE.md"
       ],
       "candidate_sha256": "3ed19c9b6dee9aec11be001096e778899b8b89bf7aa6285c5dc3ca0fcf076a7f"
+    },
+    {
+      "path": "chapters/25-the-conversation-that-need-not-begin.md",
+      "kind": "AI-assisted editorial synthesis of author-proposed headless service consumption, continuous relational activity, optional surfaces and federated agencies",
+      "source_relations": [
+        "chapters/13-pattern-that-makes-patterns.md",
+        "chapters/14-what-is-an-ia.md",
+        "chapters/15-common-language.md",
+        "chapters/22-the-observer-and-the-observed.md",
+        "chapters/23-building-the-alien.md",
+        "chapters/24-the-right-to-continue.md",
+        "COTHUNK-EXPERIMENT.md",
+        "LIVE.md"
+      ],
+      "candidate_sha256": "3fc244c3a2ff152b5ba4d20b90e36fccbfce6ace43233b9afad209c829c5ba26"
     }
   ],
   "navigation": {
-    "README.md": "8d1c67d287ff24d46cd40ff4ed5cc99f606fbd766f5a9bd879c50bfb7f1a3b62",
-    "CONTENTS.md": "c331c45f99da5ea9b2d045338d22d38780e88d208e001821b72d0e3620d13746"
+    "README.md": "04ed3bb8da41d410ffa1022c729c60c1607d4aa1da899622d2f4bf83d209b3c7",
+    "CONTENTS.md": "8ed0918f4829f5b0a584a26e3131461b63952f74be9432a0a4d9f41637e5bce9"
   },
   "research_relations": [
     {
@@ -126,6 +141,54 @@
       "section": "the-dance",
       "classification": "PHILOSOPHICAL_PROPOSAL",
       "question": "What forms of togetherness support rather than erase difference?"
+    },
+    {
+      "concept": "Headless service consumption",
+      "section": "what-if-the-intelligence-had-no-conversation-window",
+      "classification": "DESIGN_HYPOTHESIS",
+      "question": "Can work and delegated commitments survive replacement of an authorised model or interface without disclosing the whole conversation?"
+    },
+    {
+      "concept": "CoThunk / CoSong / CoRelagram",
+      "section": "a-thunk-a-song-and-a-web-of-relations",
+      "classification": "RESEARCH_HYPOTHESIS",
+      "question": "Do context variation and observable coordination improve verified discoveries without mistaking representation for subjective experience?"
+    },
+    {
+      "concept": "CoOrbWave / CoTime",
+      "section": "from-the-alternating-turn-to-a-field-of-events",
+      "classification": "DESIGN_HYPOTHESIS",
+      "question": "Can asynchronous event traces preserve causality, invalidate stale work, and outperform a matched turn-based workflow?"
+    },
+    {
+      "concept": "CoTurtles / inversion / federation",
+      "section": "a-federation-need-not-be-a-single-mind",
+      "classification": "DESIGN_HYPOTHESIS",
+      "question": "Can recursive, reversible bounded work retain independent identities and prevent authority amplification?"
+    },
+    {
+      "concept": "Enterprise agency evolution",
+      "section": "a-federation-need-not-be-a-single-mind",
+      "classification": "RESEARCH_QUESTION",
+      "question": "Which separately qualified capabilities and approved changes of role permit more general cooperation without bypassing constraints?"
+    },
+    {
+      "concept": "CoFUBAR / optional surfaces",
+      "section": "surfaces-we-need-not-live-inside",
+      "classification": "DESIGN_HYPOTHESIS",
+      "question": "Can equivalent qualified work be projected intelligibly to human and machine readers while retaining their choice, correction and refusal?"
+    },
+    {
+      "concept": "Continuous agency demonstration",
+      "section": "what-would-we-show-in-a-demonstration",
+      "classification": "PROPOSED_TEST",
+      "question": "Do matched event-driven workflows improve verified completion and human-time cost while surviving interruption, conflict, stale predictions and revoked delegation?"
+    },
+    {
+      "concept": "CoTog / reciprocal intelligibility",
+      "section": "what-would-we-show-in-a-demonstration",
+      "classification": "PHILOSOPHICAL_PROPOSAL",
+      "question": "Can unlike participants understand one another sufficiently to cooperate voluntarily without assuming equivalent subjective experience or requiring sameness?"
     }
   ],
   "nonclaims": [
@@ -133,6 +196,7 @@
     "No new verification of extraordinary observations or historic presentation.",
     "No proof of continuous local FU inference implied by this editorial chapter.",
     "Historical author-supplied source remains distinct from reader adaptation.",
-    "No proof of canonical acceptance or reader UX acceptance."
+    "No proof of canonical acceptance or reader UX acceptance.",
+    "Chapter 25 contains candidate design and comparative experiments; no continuous agency, federation, consciousness, or demonstration is established by this manuscript."
   ]
 }
