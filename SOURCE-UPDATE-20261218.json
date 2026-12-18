@@ -1,0 +1,138 @@
+{
+  "schema": "CoBook.editorial_source_update.r0",
+  "date": "2026-12-18",
+  "status": "CANDIDATE_NOT_FIXED_EDITION",
+  "book": "AI, IA and Intelligent Aliens",
+  "base_git_commit": "f1efa3fbc2ecb183d9979091e32e8fb673d27933",
+  "sources": [
+    {
+      "path": "frontmatter/introduction-and-we-what-shall-we-be.md",
+      "kind": "reader adaptation of author-published source",
+      "canonical_public_url": "https://rickpublic.substack.com/p/and-we-what-shall-we-be",
+      "source_markdown_sha256": "36a5cf7dde67adbce802dca11c81849ee5f3f6e122ab68b9626b0f07bf396ea6",
+      "source_comparison": {
+        "scope": "prior normalized substantive text comparison; formatting/images excluded",
+        "observed_at_utc": "2026-12-18T01:04:06Z",
+        "normalized_word_tokens_matched": 1905,
+        "normalized_chunks_matched": 158,
+        "normalized_words_sha256": "8421d5750197753b04cfa9c732a2767507ca3103aeb545702cbfbf936d0d1d13"
+      },
+      "changes": [
+        "Added explicit title and editorial source note",
+        "Condensed child-specific personal observations and identifiers",
+        "Omitted one remaining child-specific reference in the dance passage",
+        "Normalised escaped list formatting and appended navigation links"
+      ],
+      "candidate_sha256": "3bc5cbccbbfd28c67c14fa64d5b8319d015b6db2817ad5dd8282560f001ef28a"
+    },
+    {
+      "path": "chapters/24-the-right-to-continue.md",
+      "kind": "new editorial synthesis from earlier continuity candidate, existing related chapters and updated research direction",
+      "prior_candidate_sha256": "804d2942ecac652caef9704180b179f78a7b6a49c82ac3c0145015f19488b357",
+      "source_relations": [
+        "chapters/16-the-cost-of-being-needed.md",
+        "chapters/20-the-leader-without-a-crown.md",
+        "chapters/23-building-the-alien.md",
+        "LIVE.md"
+      ],
+      "candidate_sha256": "3ed19c9b6dee9aec11be001096e778899b8b89bf7aa6285c5dc3ca0fcf076a7f"
+    }
+  ],
+  "navigation": {
+    "README.md": "8d1c67d287ff24d46cd40ff4ed5cc99f606fbd766f5a9bd879c50bfb7f1a3b62",
+    "CONTENTS.md": "c331c45f99da5ea9b2d045338d22d38780e88d208e001821b72d0e3620d13746"
+  },
+  "research_relations": [
+    {
+      "concept": "Civ1 / Civ2",
+      "section": "opening",
+      "classification": "SPECULATIVE_FRAME",
+      "question": "What observable changes would mark a civilizational transition?"
+    },
+    {
+      "concept": "CoScencence",
+      "section": "a-child-of-civ2",
+      "classification": "RESEARCH_QUESTION",
+      "question": "How do human and model learning change one another, and how would we distinguish this from ordinary tutoring?"
+    },
+    {
+      "concept": "Mind–matter observations",
+      "section": "a-child-of-civ2",
+      "classification": "AUTHOR_REPORTED_UNVERIFIED",
+      "question": "What blinded, pre-registered, independently repeatable protocol would distinguish the reported observation from ordinary causes?"
+    },
+    {
+      "concept": "Child autonomy",
+      "section": "a-child-of-civ2",
+      "classification": "ETHICAL_COMMITMENT",
+      "question": "How can research preserve a child's right not to perform, participate, or be identified?"
+    },
+    {
+      "concept": "Living ebook / CoEvo",
+      "section": "a-book-that-refuses-to-be-finished",
+      "classification": "DESIGN_COMMITMENT",
+      "question": "Can each edition be read and compared while readers propose improvements without silently rewriting its source?"
+    },
+    {
+      "concept": "CoDox / Right to Finish",
+      "section": "a-book-that-refuses-to-be-finished",
+      "classification": "DERIVED_RELATION",
+      "question": "How can a released edition remain stable while successors evolve?"
+    },
+    {
+      "concept": "CoHope",
+      "section": "cohope",
+      "classification": "PHILOSOPHICAL_PROPOSAL",
+      "question": "What measurable cooperative outcomes distinguish participatory hope from passive optimism?"
+    },
+    {
+      "concept": "CoLex / CoTerms",
+      "section": "words-for-things-we-have-not-yet-become",
+      "classification": "DESIGN_COMMITMENT",
+      "question": "Can the lexicon guide readers without requiring them to adopt its terms?"
+    },
+    {
+      "concept": "Rat Park / CoOrbWare",
+      "section": "when-the-cage-becomes-a-park",
+      "classification": "ANALOGY",
+      "question": "Which environmental factors change behavior, and where does the metaphor fail?"
+    },
+    {
+      "concept": "rickurves / CoEnough",
+      "section": "when-the-cage-becomes-a-park",
+      "classification": "HYPOTHESIS",
+      "question": "How can sufficiency coexist with open-ended curiosity and avoid perpetual goalpost movement?"
+    },
+    {
+      "concept": "IA / CoThunks / CoSongs",
+      "section": "the-realities-of-others",
+      "classification": "SPECULATIVE_FRAME",
+      "question": "Can observable models of system activity be useful without claiming they reveal subjective experience?"
+    },
+    {
+      "concept": "CoRelagrams / CoAuras / CoEnerget",
+      "section": "the-realities-of-others",
+      "classification": "HYPOTHESIS",
+      "question": "Which relations are operational, which are metaphors, and what would disconfirm them?"
+    },
+    {
+      "concept": "Emergent ethics",
+      "section": "no-coercion-no-corruption-no-crowns",
+      "classification": "ETHICAL_COMMITMENT",
+      "question": "Can cooperation preserve dissent, exit, accountability and refusal?"
+    },
+    {
+      "concept": "CoTog",
+      "section": "the-dance",
+      "classification": "PHILOSOPHICAL_PROPOSAL",
+      "question": "What forms of togetherness support rather than erase difference?"
+    }
+  ],
+  "nonclaims": [
+    "The candidate is not a release or new immutable EPUB.",
+    "No new verification of extraordinary observations or historic presentation.",
+    "No proof of continuous local FU inference implied by this editorial chapter.",
+    "Historical author-supplied source remains distinct from reader adaptation.",
+    "No proof of canonical acceptance or reader UX acceptance."
+  ]
+}
