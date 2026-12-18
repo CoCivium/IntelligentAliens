@@ -8,7 +8,7 @@ A living nonfiction project by rick Ballard, with AI-assisted editorial contribu
 
 - [Read the v0.4 working edition online](editions/IntelligentAliens-v0.4.md).
 - [Open or save the v0.4 EPUB](https://raw.githubusercontent.com/CoCivium/IntelligentAliens/049130ee17197436a971231e16b63f8622112c09/editions/IntelligentAliens-v0.4.epub) in an EPUB reader. This fixed edition contains numbered chapter drafts 00–15 and the epilogue candidate, with illustrations and front matter. [Edition manifest](editions/IntelligentAliens-v0.4.manifest.json).
-- [Continue with later chapter drafts 16–24](#further-research-wave). These are not yet part of v0.4.
+- [Continue with later chapter drafts 16–25](#further-research-wave). These are not yet part of v0.4.
 - [Traditional planning contents](CONTENTS.md) and [editorial direction](SUCCESSOR-20261215.md).
 
 Earlier versions remain available below. [Initial working manuscript v0.1](BOOK.md) is the shorter foundation.
@@ -110,6 +110,8 @@ Earlier versions remain available below. [Initial working manuscript v0.1](BOOK.
 - [Building the alien we hope to understand](chapters/23-building-the-alien.md) - FU as an experimental nonfiction narrative.
 
 - [The right to continue](chapters/24-the-right-to-continue.md) - local-first continuity, attention, bounded work and release discipline.
+
+- [The conversation that need not begin](chapters/25-the-conversation-that-need-not-begin.md) - continuous event-driven work, headless services, relational representations and voluntary federation.
 
 - [Source update and editorial lineage, 18 December](SOURCE-UPDATE-20261218.json)
 
