@@ -21,9 +21,10 @@
         "Added explicit title and editorial source note",
         "Condensed child-specific personal observations and identifiers",
         "Omitted one remaining child-specific reference in the dance passage",
-        "Normalised escaped list formatting and appended navigation links"
+        "Normalised escaped list formatting and appended navigation links",
+        "Qualified the authorial conjecture about AI thought and subjective experience following independent editorial review; no personal details added."
       ],
-      "candidate_sha256": "3bc5cbccbbfd28c67c14fa64d5b8319d015b6db2817ad5dd8282560f001ef28a"
+      "candidate_sha256": "a90942f314c00a2260acbfeb59a30d5a2977959f032716f3237dfebd6beb9755"
     },
     {
       "path": "chapters/24-the-right-to-continue.md",
