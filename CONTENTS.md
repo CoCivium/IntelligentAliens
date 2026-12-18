@@ -2,10 +2,15 @@
 
 Living planning projection, 15 December 2026. Chapter numbers are navigational identifiers, not permanent page numbers. Planned slots are not written chapters. The 280,000-word horizon is adjustable; no blank filler is counted as authored content.
 
-[Read the v0.4 working edition](editions/IntelligentAliens-v0.4.md) | [EPUB v0.4](https://raw.githubusercontent.com/CoCivium/IntelligentAliens/049130ee17197436a971231e16b63f8622112c09/editions/IntelligentAliens-v0.4.epub) | [Later chapter drafts 16–23](README.md#further-research-wave) | [CoArch navigation](ARCHITECTURE.md) | [Living research](LIVE.md)
+[Read the v0.4 working edition](editions/IntelligentAliens-v0.4.md) | [EPUB v0.4](https://raw.githubusercontent.com/CoCivium/IntelligentAliens/049130ee17197436a971231e16b63f8622112c09/editions/IntelligentAliens-v0.4.epub) | [Later chapter drafts 16–24](README.md#further-research-wave) | [CoArch navigation](ARCHITECTURE.md) | [Living research](LIVE.md)
 
 The fixed v0.4 edition contains chapters 00–15 and the epilogue candidate. This table below is a separate long-horizon planning scaffold, not the contents of v0.4. Earlier [v0.2 reading source](editions/IntelligentAliens-v0.2.md) remains preserved.
 
+
+## Front matter
+
+- [And we, what shall we be?](frontmatter/introduction-and-we-what-shall-we-be.md) — new introduction candidate, not part of the frozen v0.4 edition.
+- [The right to continue](chapters/24-the-right-to-continue.md) — further research chapter.
 
 ## Part 1: Origins and the human journey
 
