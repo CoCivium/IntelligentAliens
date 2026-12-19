@@ -4,7 +4,7 @@
   "state": "CANDIDATE_NOT_CANON",
   "parent_commit": "d8e2816580d11b778977b11bd286bb22354f2ba5",
   "new_chapter": "chapters/27-the-product-that-need-not-be-the-same.md",
-  "chapter_sha256": "9abcc8de6b9ed4d1c5c66e414463aa80ad000215606ebc1093714f4934285c95",
+  "chapter_sha256": "7433189a10c4d622a849e3bc6671ae57babc9bc0e59785d6d30c334c3751b918",
   "source": {
     "kind": "author-directed AI-assisted editorial draft",
     "themes": [
@@ -34,5 +34,26 @@
     "not a live FU capability",
     "not part of frozen v0.4 or a fixed release"
   ],
-  "engineering_parallel": "isolated synthetic non-executing release-return projection tests; no live upgrade, global authority or erasure claim"
+  "engineering_parallel": "isolated synthetic non-executing release-return projection tests; no live upgrade, global authority or erasure claim",
+  "prior_term_reconciliation": {
+    "state": "conversation-level retrieval; no original artifacts verified",
+    "dates": [
+      "2026-04-17",
+      "2026-06-02",
+      "2026-07-30",
+      "2026-08-28",
+      "2026-08-30"
+    ],
+    "preserved": [
+      "CoCore stable shared capabilities/state",
+      "CoKernel minimum trusted execution/coordination",
+      "CoSpine continuity/connective identity, authority, lineage, evidence",
+      "CoCrux decisive issue/convergence",
+      "CoModules bounded attachable capabilities; promotion through qualification"
+    ],
+    "unresolved": [
+      "exact earlier definitions of CoProdlets, CoServelets, cultural/individual trainability and CoAlienModel+"
+    ],
+    "nonclaim": "No canon or exhaustive history inferred from conversation retrieval."
+  }
 }
