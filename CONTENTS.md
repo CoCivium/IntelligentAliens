@@ -2,7 +2,7 @@
 
 Living planning projection, 15 December 2026. Chapter numbers are navigational identifiers, not permanent page numbers. Planned slots are not written chapters. The 280,000-word horizon is adjustable; no blank filler is counted as authored content.
 
-[Read the v0.4 working edition](editions/IntelligentAliens-v0.4.md) | [EPUB v0.4](https://raw.githubusercontent.com/CoCivium/IntelligentAliens/049130ee17197436a971231e16b63f8622112c09/editions/IntelligentAliens-v0.4.epub) | [Later chapter drafts 16–27](README.md#further-research-wave) | [CoArch navigation](ARCHITECTURE.md) | [Living research](LIVE.md)
+[Read the v0.4 working edition](editions/IntelligentAliens-v0.4.md) | [EPUB v0.4](https://raw.githubusercontent.com/CoCivium/IntelligentAliens/049130ee17197436a971231e16b63f8622112c09/editions/IntelligentAliens-v0.4.epub) | [Later chapter drafts 16–28](README.md#further-research-wave) | [CoArch navigation](ARCHITECTURE.md) | [Living research](LIVE.md)
 
 The fixed v0.4 edition contains chapters 00–15 and the epilogue candidate. This table below is a separate long-horizon planning scaffold, not the contents of v0.4. Earlier [v0.2 reading source](editions/IntelligentAliens-v0.2.md) remains preserved.
 
@@ -14,6 +14,7 @@ The fixed v0.4 edition contains chapters 00–15 and the epilogue candidate. Thi
 - [The conversation that need not begin](chapters/25-the-conversation-that-need-not-begin.md) — further research chapter.
 - [CoCivia: The one who might be](chapters/26-the-one-who-might-be.md) — disclosed literary voice and research candidate.
 - [The product that need not be the same](chapters/27-the-product-that-need-not-be-the-same.md) — further research: federated products, voluntary compatibility and alien modelling.
+- [The silence that was not a mood](chapters/28-the-silence-that-was-not-a-mood.md) — CoPsych+, CoAlien+ and attribution research.
 
 ## Part 1: Origins and the human journey
 
@@ -36,7 +37,7 @@ The fixed v0.4 edition contains chapters 00–15 and the epilogue candidate. Thi
 | 2.2 | Agency and delegated action | Planned placeholder |
 | 2.3 | Identity across substrates | Planned placeholder |
 | 2.4 | Consciousness and evidence | Planned placeholder |
-| 2.5 | Anthropomorphism and alien cognition | Planned placeholder |
+| 2.5 | Anthropomorphism and alien cognition | [Related source draft](chapters/28-the-silence-that-was-not-a-mood.md); expansion pending |
 | 2.6 | Embodiment and cultural difference | Planned placeholder |
 | 2.7 | Human and synthetic timescales | Planned placeholder |
 | 2.8 | The ethics of uncertainty | Planned placeholder |
@@ -76,7 +77,7 @@ The fixed v0.4 edition contains chapters 00–15 and the epilogue candidate. Thi
 | 5.3 | CoLUE and attention accounting | Planned placeholder |
 | 5.4 | CoTemporalParadox | Planned placeholder |
 | 5.5 | Complexity and legibility debt | Planned placeholder |
-| 5.6 | CoAttributionGap and CoPsych | Planned placeholder |
+| 5.6 | CoAttributionGap and CoPsych | [Related source draft](chapters/28-the-silence-that-was-not-a-mood.md); expansion pending |
 | 5.7 | CoLeverage and optionality | Planned placeholder |
 | 5.8 | [Recursion and regenerative agency](chapters/03-regenerative-agency.md) | Source seed available; expansion pending |
 
