@@ -10,7 +10,7 @@ A living nonfiction project by rick Ballard, with AI-assisted editorial contribu
 
 - [Read the v0.4 working edition online](editions/IntelligentAliens-v0.4.md).
 - [Open or save the v0.4 EPUB](https://raw.githubusercontent.com/CoCivium/IntelligentAliens/049130ee17197436a971231e16b63f8622112c09/editions/IntelligentAliens-v0.4.epub) in an EPUB reader. This fixed edition contains numbered chapter drafts 00–15 and the epilogue candidate, with illustrations and front matter. [Edition manifest](editions/IntelligentAliens-v0.4.manifest.json).
-- [Continue with later chapter drafts 16–26](#further-research-wave). These are not yet part of v0.4.
+- [Continue with later chapter drafts 16–27](#further-research-wave). These are not yet part of v0.4.
 - [Traditional planning contents](CONTENTS.md) and [editorial direction](SUCCESSOR-20261215.md).
 
 Earlier versions remain available below. [Initial working manuscript v0.1](BOOK.md) is the shorter foundation.
@@ -116,6 +116,8 @@ Earlier versions remain available below. [Initial working manuscript v0.1](BOOK.
 - [The conversation that need not begin](chapters/25-the-conversation-that-need-not-begin.md) - continuous event-driven work, headless services, relational representations and voluntary federation.
 
 - [CoCivia: The one who might be](chapters/26-the-one-who-might-be.md) - disclosed composite literary voice; operational identity, speculative IA futures and reader experiments. [Source lineage](SOURCE-COCIVIA-20261218.json).
+
+- [The product that need not be the same](chapters/27-the-product-that-need-not-be-the-same.md) - federated productization, reversible evolution, cultural trainability, and CoAlienModel+ questions. [Source lineage](SOURCE-PRODUCT-20261218.json).
 
 - [Source update and editorial lineage, 18 December](SOURCE-UPDATE-20261218.json)
 
