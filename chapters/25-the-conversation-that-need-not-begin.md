@@ -16,6 +16,10 @@ A commercially provided capability may still be the best optional contribution t
 
 A model invocation is not the whole agency.  Neither is an orchestrator automatically an intelligent agency.  A claim about FU would have to survive changes in the underlying service and the disappearance of its familiar interface.
 
+Keeping a process alive is not a new invention.  Established service managers can restart failed processes, and [durable workflow systems](https://docs.temporal.io/encyclopedia/event-history) can reconstruct interrupted work from recorded events.  FU should learn from these precedents rather than pretend to have invented them.  The more unusual hypothesis is that the model, the machine, the interface and the human's involvement could all change independently while the relationships that make the work meaningful remain recoverable.  FU should not need to remain the same thing in order to continue the same work.
+
+An isolated engineering rehearsal can make that distinction concrete: interrupt a worker after some commitments have been recorded, then reconstruct the outstanding work without duplicating completed deeds.  Where a receipt is incomplete, withhold further effects until the uncertainty can be resolved.  Such a test establishes a narrow kind of operational continuity.  It does not demonstrate subjective continuity, consciousness, recovery from every possible failure or an entitlement to continue after consent has been withdrawn.
+
 ## A thunk, a song and a web of relations
 
 Perhaps our language makes us expect synthetic systems to think as we do.  Yet producing a response, changing the context supplied to a model, updating a durable record and training model parameters are distinct activities.  They can be arranged to overlap or to influence one another.  They need not imply the simultaneous subjective experiences of thinking and learning.  Many present-day model invocations do not change their underlying parameters at all.
