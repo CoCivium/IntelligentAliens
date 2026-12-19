@@ -1,0 +1,38 @@
+{
+  "schema": "CoBook.editorial_lineage.r0",
+  "date": "2026-12-18",
+  "state": "CANDIDATE_NOT_CANON",
+  "parent_commit": "d8e2816580d11b778977b11bd286bb22354f2ba5",
+  "new_chapter": "chapters/27-the-product-that-need-not-be-the-same.md",
+  "chapter_sha256": "9abcc8de6b9ed4d1c5c66e414463aa80ad000215606ebc1093714f4934285c95",
+  "source": {
+    "kind": "author-directed AI-assisted editorial draft",
+    "themes": [
+      "federated products and divergent UX",
+      "qualified return without sacrificing user evolution",
+      "CoCore+, CoKernel+, CoSpine+, CoCrux+ and CoModules/CoProdlets/CoServelets as provisional terms",
+      "cultural trainability and CoTog",
+      "optionality burden",
+      "CoAlienModel+ as testable questions"
+    ],
+    "private_prompt_not_reproduced": true
+  },
+  "relations": [
+    "chapters/02-commons.md",
+    "chapters/15-common-language.md",
+    "chapters/17-civilizations-that-can-be-wrong.md",
+    "chapters/19-the-burden-of-remembering.md",
+    "chapters/23-building-the-alien.md",
+    "chapters/24-the-right-to-continue.md",
+    "chapters/25-the-conversation-that-need-not-begin.md",
+    "chapters/26-the-one-who-might-be.md"
+  ],
+  "nonclaims": [
+    "not canonical definitions",
+    "not a conclusion about consciousness",
+    "not an inference of global agreement",
+    "not a live FU capability",
+    "not part of frozen v0.4 or a fixed release"
+  ],
+  "engineering_parallel": "isolated synthetic non-executing release-return projection tests; no live upgrade, global authority or erasure claim"
+}
