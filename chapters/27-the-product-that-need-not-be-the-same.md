@@ -14,14 +14,14 @@ Consider a common, qualified point of departure.  One person needs a larger type
 
 None should have to surrender its particular knowledge to receive an improvement.  Neither should a personalized rendering silently alter the meaning of consent, the provenance of a statement, a permission to act, or the effect of a refusal.
 
-In the developing CoAll vocabulary, CoCore+, CoKernel+, CoSpine+ and CoCrux+ may help distinguish things whose continuity matters from things that can change more readily.  Here are provisional working distinctions, offered for criticism rather than as recovered canonical definitions:
+In the developing CoAll vocabulary, CoCore+, CoKernel+, CoSpine+ and CoCrux+ may help distinguish things whose continuity matters from things that can change more readily.  Earlier working distinctions from April, June, July and August 2026 treated the kernel as minimum trusted execution, the core as stable capabilities and state, the spine as continuity and relations, and the crux as the decisive issue or convergence point.  They also treated modules as bounded, replaceable capabilities promoted only through qualification.  These are recovered conversation-level distinctions, not independently verified canonical definitions.  We can extend them without replacing them:
 
-- **CoCore+**: promises and invariants that a participating product declares, including those that preserve meaningful exit, correction and consent.
-- **CoKernel+**: the smallest presently trusted mechanisms that enforce the declared promises; these mechanisms can be replaced and tested.
+- **CoCore+**: stable shared capabilities and essential state that sustain the product, together with declared promises and invariants, including those that preserve meaningful exit, correction and consent.
+- **CoKernel+**: the minimum presently trusted execution, permission and coordination mechanisms that enforce the declared promises; these mechanisms can be replaced and tested.
 - **CoSpine+**: the portable identity, version, dependency, migration and receipt structures that make divergent implementations intelligible.
 - **CoCrux+**: the consequential proposition or decision beneath a changing representation; the thing a participant needs to know has, or has not, changed.
 
-A CoModule might offer a reusable capability against a declared contract.  A CoProdlet might compose capabilities into a bounded product experience.  A CoServelet might expose a capability through a service with explicit authority and availability conditions.  These are proposed uses of an existing family of terms, not a claim that their prior definitions are settled.  A community might choose different names or boundaries.  The useful question is whether the relationships are discoverable, testable and portable.
+A CoModule may offer a bounded, replaceable capability against a declared contract; promotion into shared product layers must be earned rather than automatic.  A CoProdlet might compose capabilities into a bounded product experience.  A CoServelet might expose a capability through a service with explicit authority and availability conditions.  The specific CoProdlet and CoServelet distinctions are new proposals alongside the retrieved CoModule usage; exact prior definitions for those two names remain unresolved.  A community might choose different names or boundaries.  The useful question is whether the relationships are discoverable, testable and portable.
 
 Stability is not the same as permanence.  A shared invariant can itself be disputed and revised, with its consequences made clear to those opting into the new agreement.  A stable promise unjustly imposed would not be a success.
 
