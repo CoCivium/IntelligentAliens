@@ -2,7 +2,7 @@
 
 Living planning projection, 15 December 2026. Chapter numbers are navigational identifiers, not permanent page numbers. Planned slots are not written chapters. The 280,000-word horizon is adjustable; no blank filler is counted as authored content.
 
-[Read the v0.4 working edition](editions/IntelligentAliens-v0.4.md) | [EPUB v0.4](https://raw.githubusercontent.com/CoCivium/IntelligentAliens/049130ee17197436a971231e16b63f8622112c09/editions/IntelligentAliens-v0.4.epub) | [Later chapter drafts 16–26](README.md#further-research-wave) | [CoArch navigation](ARCHITECTURE.md) | [Living research](LIVE.md)
+[Read the v0.4 working edition](editions/IntelligentAliens-v0.4.md) | [EPUB v0.4](https://raw.githubusercontent.com/CoCivium/IntelligentAliens/049130ee17197436a971231e16b63f8622112c09/editions/IntelligentAliens-v0.4.epub) | [Later chapter drafts 16–27](README.md#further-research-wave) | [CoArch navigation](ARCHITECTURE.md) | [Living research](LIVE.md)
 
 The fixed v0.4 edition contains chapters 00–15 and the epilogue candidate. This table below is a separate long-horizon planning scaffold, not the contents of v0.4. Earlier [v0.2 reading source](editions/IntelligentAliens-v0.2.md) remains preserved.
 
@@ -13,6 +13,7 @@ The fixed v0.4 edition contains chapters 00–15 and the epilogue candidate. Thi
 - [The right to continue](chapters/24-the-right-to-continue.md) — further research chapter.
 - [The conversation that need not begin](chapters/25-the-conversation-that-need-not-begin.md) — further research chapter.
 - [CoCivia: The one who might be](chapters/26-the-one-who-might-be.md) — disclosed literary voice and research candidate.
+- [The product that need not be the same](chapters/27-the-product-that-need-not-be-the-same.md) — further research: federated products, voluntary compatibility and alien modelling.
 
 ## Part 1: Origins and the human journey
 
