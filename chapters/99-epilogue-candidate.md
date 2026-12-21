@@ -22,4 +22,6 @@ An intelligence may be instantiated through many changing processes and relation
 
 If there is a secret at the end of this book, it is this: you do not need to become an alien to make room for one.
 
+**Carry this:** Cooperation need not require sameness.
+
 Grow together. Grow differently. Leave room for what comes next.

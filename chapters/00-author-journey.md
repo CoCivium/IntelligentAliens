@@ -19,3 +19,5 @@ The supplied CV reports a December 10, 2026 census of 1,981,201 files (951 GiB),
 Perhaps the recurring question was never simply how to make technology do more. Perhaps it was how to ensure that people could still recognize what their efforts meant when technology did more. That is the literary thread this book will explore.
 
 Source note: author-supplied CV, pp. 1-6, December 2026; author-supplied account of Godspawn. Career details are self-reported; independent verification and author review remain pending. Private contact details and the underlying CV are deliberately not reproduced here.
+
+**Carry this:** What we count can reveal a career's scale without revealing what its work means.

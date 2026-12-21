@@ -21,3 +21,5 @@ This is one way to connect CoCommons, CoTheoryAll, CoLUE and completion debt wit
 3. Bainbridge, L. (1983). Ironies of automation. Automatica, 19(6), 775-779. https://doi.org/10.1016/0005-1098(83)90046-8
 
 Bibliographic details and available descriptions were checked on 15 December 2026. Full-text comparative review, originality assessment and empirical validation are pending. AI-assisted candidate chapter; no claim of peer review.
+
+**Carry this:** The work of a group is not explained by the cleverness of any one member.

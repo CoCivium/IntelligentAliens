@@ -17,3 +17,5 @@ The ethical aspiration is not that every idea deserves equal confidence. It is t
 The future might belong not to the civilization that makes the fewest mistakes, but to civilizations whose mistakes remain survivable.
 
 Candidate research synthesis; external scholarship and historical terminology remain to be reconciled. No claim of demonstrated civilizational superiority.
+
+**Carry this:** Keep mistakes survivable by preserving ways to question, reverse and learn from them.

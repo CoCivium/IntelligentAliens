@@ -39,3 +39,5 @@ If human and synthetic systems differ along several independent dimensions, thei
 Ask whether existing agent architectures already capture the proposed IA distinction. Seek counterexamples to substrate-independent continuity. Compare the operational identity proposal with distributed systems, provenance and institutional identity. Examine whether the four dimensions omit important social or embodied aspects. Do not confuse a proposed vocabulary with an established scientific taxonomy.
 
 Research companion: https://github.com/CoCivium/GluKeyCivH0 . This chapter is a new explanatory synthesis, not an exact reconstruction of the historical CoAll corpus. A verified scholarly bibliography remains outstanding.
+
+**Carry this:** Intelligence, agency, identity and experience are different questions; an answer to one is not an answer to all.

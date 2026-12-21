@@ -27,3 +27,5 @@ The book itself can serve as one authorized public receiver of selected intellec
 The goal is not to make machines experience time as humans do. It is to make their work recoverable and their relationships compatible with human lives.
 
 Candidate synthesis, 15 December 2026. Historical lineage: author-supplied December 13 CoThunk and CoAbstratus discussion; previous chapters on temporal coexistence and layered IA architecture. Source records remain private. External scholarship, historical semantics and empirical validation remain outstanding.
+
+**Carry this:** A conversation is not durable just because it happened; useful discoveries need a recoverable record.

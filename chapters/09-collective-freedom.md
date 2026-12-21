@@ -23,3 +23,5 @@ Compare centralized and federated arrangements under matched tasks and resources
 Perhaps the real achievement of a future intelligent civilization will not be that everyone can contribute to everything, but that nobody must contribute to everything in order to belong.
 
 Sources for further reading: Hutchins (1995), Cognition in the Wild; Ostrom (2010), doi:10.1257/aer.100.3.641; Bainbridge (1983), doi:10.1016/0005-1098(83)90046-8; Simon (1971), Designing Organizations for an Information-Rich World; Hirschman (1970), Exit, Voice, and Loyalty; Sen (1999), Development as Freedom; Nussbaum (2011), Creating Capabilities; Woolley et al. (2010), doi:10.1126/science.1193147. These are scholarly leads and conceptual precedents, not evidence for the novel synthesis. Full-text review and independent evaluation remain outstanding.
+
+**Carry this:** Judge a civilization's intelligence partly by the freedom it gives its least powerful participants.
