@@ -29,3 +29,5 @@ In one hopeful scenario it helps a town recover from a flood, coordinates indepe
 Can different temporal horizons become complementary rather than alienating? Compare workflows with serial human wake requests, bounded event-driven coordination and predictive reversible preparation. Keep the same authority gates and task quality requirements. Measure completion, attention, waiting, errors and recovery. Hold the gated dependency, not unrelated work. Include cases in which prediction wastes resources or increases risk.
 
 This is a proposed research synthesis connecting CoTemporalParadox, CoHUT, CoParallelity, CoTog and the rickurves. It is not an established result about synthetic motivation, sentience or civilization. Historical topology artifacts and external scheduling and human-factors scholarship require further source verification.
+
+**Carry this:** Let different clocks complement one another without making one participant wait unnecessarily for another.

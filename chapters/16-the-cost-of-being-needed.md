@@ -13,3 +13,5 @@ The cloud visitor learns to leave a task recoverable without demanding that its 
 Perhaps the most useful helper is not the one that needs us least, but the one that respects our freedom to decide when we are needed.
 
 Candidate synthesis of the book's temporal coexistence, collective freedom and regenerative agency themes. Historical CoHUT semantics and empirical measurement remain to be qualified.
+
+**Carry this:** A helper that returns time to people is more valuable than one that merely multiplies their obligations.

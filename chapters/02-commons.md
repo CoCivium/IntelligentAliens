@@ -37,3 +37,5 @@ The challenge is not merely technical. Whoever controls access to the commons ca
 Could ordinary distributed systems and institutional arrangements already supply everything proposed here? Where does persistent agency add measurable value? What failures become more likely when identity and capability are distributed? What evidence would distinguish genuine operational continuity from a convincing imitation? Can participants meaningfully leave when essential services depend on a commons?
 
 Research lineage: https://github.com/CoCivium/GluKeyCivH0/blob/v0.3/COMMONS.md . This chapter develops the earlier public research companion into an accessible narrative. It does not establish canonical CoAll definitions, deployed infrastructure or sentience. Independent citations and editorial review remain outstanding.
+
+**Carry this:** A commons is useful only if its participants can verify what it does and remain free to leave.

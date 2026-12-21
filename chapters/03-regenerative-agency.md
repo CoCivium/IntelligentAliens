@@ -39,3 +39,5 @@ Choose a repetitive task. Compare direct completion, reusable automation and an 
 Compare these concepts with established work on option value, network effects, causal inference, distributed systems and organizational learning. Ask whether the new vocabulary adds explanatory or engineering value. Reject measures that reward artificial scope expansion, unsupported attribution or dependency creation. The objective is meaningful benefit, not an impressive count of branches.
 
 Research companion: https://github.com/CoCivium/GluKeyCivH0/blob/main/CORELAGRAMS.md . Models are illustrative proposals, not empirical findings or certified CoPriMath definitions. Scholarly citations and independent review remain outstanding.
+
+**Carry this:** A useful action can do more than finish a task: it can create opportunities for others.

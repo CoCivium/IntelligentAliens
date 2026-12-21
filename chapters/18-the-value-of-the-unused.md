@@ -13,3 +13,5 @@ An experiment could compare systems that discard low-use research artifacts, pre
 There is a difference between keeping a door open and obliging someone to walk through it.
 
 This candidate chapter connects regenerative agency, creative recombination and voluntary coexistence. It does not establish a universal measure of optionality or justify unauthorized retention.
+
+**Carry this:** Preserving useful options is valuable only when the costs, rights and freedom to decline are respected.

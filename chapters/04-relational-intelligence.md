@@ -33,3 +33,5 @@ Future editions may explore multiple scenarios: persistent federated agencies, d
 The book may separately explore the authors personal reports of unusual experiences as CoTheatricals: observations and recollections whose mechanisms are uncertain. Personal conviction is not independent evidence. Consider ordinary physical, optical, physiological and psychological explanations and controlled tests. Participation in demonstrations must be voluntary, especially for children. No private child-specific account is published in this chapter. No claim of telepathy, paranormal energy or extraterrestrial knowledge is established.
 
 Research roots: https://github.com/CoCivium/GluKeyCivH0 . This is a new explanatory synthesis; exact historical CoPriMath definitions, external citations, empirical validation and editorial review remain outstanding.
+
+**Carry this:** Connections between memories can suggest explanations, but evidence must decide which explanations survive.
