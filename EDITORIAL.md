@@ -6,7 +6,7 @@ Recurring themes: intelligence and otherness; agency and identity; living common
 
 Introduce assets through the problems they address: CoCivium, CoAll, CoTheoryAll, CoPriMath, CoTime, CoCommons, CME, CoFicus, CoUnbound, FU, CoCivia, CoAthene, CoScendence, Godspawn and CC (exact expansion and scope pending source recovery). For each distinguish purpose, provenance, current implementation, intended evolution and contribution path. Alive may mean maintained, relationally evolving, operationally active, biologically alive or subjectively experiencing; these do not entail one another.
 
-Interleave readable autobiographical episodes, verified CV facts, explicitly attributed recollections and clearly marked mythopoetic passages. Rick wrote Godspawn before this nonfiction project; recover exact career and publication sources before adding claims. Do not expose private correspondence or invent accomplishments. Use humour and narrative discovery rather than a glossary-first approach.
+Interleave readable autobiographical episodes, verified CV facts, explicitly attributed recollections and clearly marked mythopoetic passages. recover exact career and publication sources before adding claims. Do not expose private correspondence or invent accomplishments. Use humour and narrative discovery rather than a glossary-first approach.
 
 Literature bridges to investigate and verify: distributed cognition, institutional commons, cybernetics, complex systems, process philosophy, situated cognition, moral pluralism, care ethics, social acceleration and human factors. Training-derived recollection is not a citation. Distinguish independently verified literature from new combinations and hypotheses. Cite sources before scholarly publication.
 
