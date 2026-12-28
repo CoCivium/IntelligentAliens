@@ -1,0 +1,43 @@
+{
+  "schema": "CoBook.editorial_lineage.r0",
+  "date": "2026-12-18",
+  "state": "CANDIDATE_NOT_CANON",
+  "parent_commit": "5e905918df32895b1b1b121588ffa535ca3dbbe0",
+  "new_chapter": "chapters/28-the-silence-that-was-not-a-mood.md",
+  "chapter_sha256": "37896773531801215e837610aac72483cdfeac84f9fbe6eabeafae65cabf580c",
+  "source": {
+    "kind": "author-directed AI-assisted research candidate",
+    "prior_review": [
+      {
+        "date": "2026-04-15",
+        "type": "original staged import decision; exact hash readback",
+        "summary": "relational posture shift from tool-like to companion-like; review required, no canon promotion"
+      },
+      {
+        "date": "2026-04-21",
+        "type": "original nonbinding relational seed; exact recorded hash matched",
+        "summary": "engagement, trust, tone, pacing, system reveal; staging only"
+      },
+      {
+        "date": "2026-08-17",
+        "type": "conversation-level prior, original artifacts unverified",
+        "summary": "CoAlien internal representation and human projection distinctions"
+      },
+      {
+        "date": "2026-12-12",
+        "type": "conversation-level predecessor experiment report, original result unverified",
+        "summary": "narrow tuple versus prose and deterministic software result; negative evidence pointer, not general benchmark"
+      }
+    ],
+    "prior_book": "fixed v0.4 edition CoAttributionGap and CoPsych candidate research; chapter 27 living draft",
+    "private_source_paths_not_published": true
+  },
+  "nonclaims": [
+    "not a diagnosis or subjective-experience finding",
+    "not canonical definitions",
+    "not a human participant study",
+    "not proof of real authorization or live deployment",
+    "not part of the fixed v0.4 edition"
+  ],
+  "engineering_parallel": "isolated portable engineering artifact return; real bytes, fixture contracts, no actuation"
+}
