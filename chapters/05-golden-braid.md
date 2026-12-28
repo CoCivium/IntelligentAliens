@@ -35,3 +35,5 @@ A practical experiment compares ordinary AI assistance with assistance that sepa
 Imagine a future research commons in which a human can contribute a question, receive a useful answer, and return years later to find a traceable family of experiments and disagreements. The commons has evolved without demanding that its contributor remain present. This is a fictional scenario illustrating a design objective, not an existing deployment. Its realization depends on governance, continuity, resources and trustworthy verification.
 
 Research roots: https://github.com/CoCivium/GluKeyCivH0 . The progress and complexity companions provide candidate models. The Golden Braid remains a symbolic research illustration; exact image publication and parameterized model development are outstanding. Independent scholarly and editorial review remain necessary.
+
+**Carry this:** As opportunities grow, progress needs measures that notice new possibilities as well as completed work.

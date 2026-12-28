@@ -27,3 +27,5 @@ Each hypothesis should retain a stable source reference, an accessible explanati
 The most interesting story may not be that we built an intelligent agency. It may be what attempting to build one teaches us about ourselves.
 
 Candidate manuscript chapter, 15 December 2026. Historical project definitions, comprehensive FU hypothesis inventory, external scholarship and implementation evidence remain to be recovered and independently qualified.
+
+**Carry this:** Let building an agency test our ideas about intelligence rather than serve as proof that those ideas are true.

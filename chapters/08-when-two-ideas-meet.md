@@ -25,3 +25,5 @@ CoAhah passages should appear throughout the book. They can be independently rel
 - Uzzi, B., Mukherjee, S., Stringer, M., and Jones, B. (2013). Atypical combinations and scientific impact. Science, 342(6157), 468-472. https://doi.org/10.1126/science.1240474 .
 
 This is an AI-assisted candidate synthesis. Originality, full-text comparison and independent evaluation remain open. The named CoAhah application does not supersede historical CoAll meanings.
+
+**Carry this:** A new combination of ideas is an invitation to test something, not a guarantee of discovery.

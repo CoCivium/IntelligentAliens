@@ -45,3 +45,5 @@ The goal is to make complexity navigable without concealing it. We should test w
 ## Qualification
 
 These are candidate explanations, not settled definitions or recovered canonical terminology. Historical CoIA, CoAll, CoObject, CoSchema, CoRelagram and representational Stax require further reconciliation. External scholarship, reader testing and executable validation remain outstanding.
+
+**Carry this:** Describe what an unfamiliar intelligence does before deciding which familiar name belongs to it.

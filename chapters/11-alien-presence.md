@@ -29,3 +29,5 @@ An illustrative experiment could compare a shared assistant architecture, indepe
 Perhaps togetherness does not require living in the same world in quite the same way. Perhaps it requires preserving enough shared ground to help one another, and enough unshared ground to become different.
 
 CoTog is the proposed ethical motif. The persistence of human-facing bridges is a new candidate research relation, not a certified historical CoTerm. Cooperation is conditional on reciprocal benefit, governance, resources and meaningful consent. Alternative trajectories include isolation, exploitation, failed translation, assimilation and loss of continuity. None should be excluded merely because the hopeful scenario is more appealing.
+
+**Carry this:** A durable relationship could make room for difference without requiring constant presence.

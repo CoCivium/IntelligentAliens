@@ -32,3 +32,5 @@ Chapter references designate existing numbered source files, not completed integ
 One source-bound contribution may support nonfiction, scholarly papers, interactive CoRelagrams, FU experiments, fictional Godspawn inspiration and educational resources. Each derivative needs its own evidence boundary, version and feedback route. A fictional derivative is not evidence for its source hypothesis. Preserve criticism and correction across versions.
 
 This is a public editorial handoff; no receiver acknowledgement, formal semantic interoperability, or autonomous worker dispatch is claimed.
+
+**Carry this:** A shared language should help unlike minds preserve meaning, disagreement and the possibility of correction.

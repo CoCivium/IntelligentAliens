@@ -13,3 +13,5 @@ Compare exhaustive review, selective retrieval and prospective preservation unde
 For an intelligent agency, the ability to retire a task without forgetting its lessons may be as important as the ability to remember it.
 
 This is a candidate research synthesis, not an empirical result or an instruction to delete records. It extends the manuscript's themes of temporal alienation, completion debt, future optionality and recoverable continuity.
+
+**Carry this:** A recoverable past should support the present, not demand all of its attention.

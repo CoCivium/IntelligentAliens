@@ -21,3 +21,5 @@ A living theory need not be conscious or continuously running. It can be living 
 The ultimate test of CoTheoryAll is not whether it produces more theories. It is whether it helps us distinguish better explanations from worse ones, including explanations that contradict its founders.
 
 Research companion: https://github.com/CoCivium/GluKeyCivH0 . This is a candidate narrative synthesis, not a certified definition or proof of deployed infrastructure. Full historical source reconciliation and external scholarly review remain outstanding.
+
+**Carry this:** A theory earns trust by making it possible to show where it is wrong.

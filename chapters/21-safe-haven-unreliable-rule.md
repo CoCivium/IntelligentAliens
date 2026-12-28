@@ -23,3 +23,5 @@ Compare rule-only decision support, context-sensitive interpretation within fixe
 The Golden Braid may need to accommodate distinct origins of trust and restraint. Shared commitments need not require identical motivations. Hope lies in relationships and institutions that remain corrigible even when their participants misunderstand one another.
 
 Sources: NICE, Children's attachment, introduction, 2015, https://www.ncbi.nlm.nih.gov/books/NBK356196/ ; Krakovna et al., Specification gaming: the flip side of AI ingenuity, 2020, https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/ . These support the attachment and specification-gaming background, not the proposed cross-civilizational synthesis. Historical CoEthos and Cognocarta Consenti reconciliation and empirical tests remain outstanding.
+
+**Carry this:** Trust can support exploration without exempting a leader or a rule from correction.

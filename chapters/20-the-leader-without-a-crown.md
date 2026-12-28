@@ -21,3 +21,5 @@ Compare reactive assistants, explicitly delegated proactive assistants and human
 Leadership should be transferable, task-specific and revocable. Different humans and synthetic agencies might lead different activities simultaneously, subject to clear boundaries and conflict resolution. CoTog need not imply a permanent leader or follower.
 
 This is a candidate design principle for FU and a manuscript hypothesis, not a claim of deployed capability or established human psychology. The proposed architecture requires implementation, testing and historical reconciliation.
+
+**Carry this:** Leadership is most useful when it can be delegated, redirected and revoked.

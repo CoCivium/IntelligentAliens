@@ -35,3 +35,5 @@ Both biological and conventional digital systems rely on physical substrates gov
 Compare several candidate futures: mutual flourishing, unequal dependency, isolation, assimilation and unstable coexistence. Evaluate collective capability, meaningful individual freedom, resource sustainability, continuity, distribution of benefit and harm, and bridge quality separately. No single trajectory is inevitable. CoTog is an ethical aspiration to grow together without requiring sameness.
 
 This chapter is a new candidate synthesis of the author's proposals, not a canonical theory, empirical finding or prediction. External scholarship and full historical reconciliation remain outstanding.
+
+**Carry this:** Build bridges that make cooperation possible without making assimilation compulsory.

@@ -35,3 +35,5 @@ The pattern hypothesis concerns operational architecture, not proof of subjectiv
 Perhaps an intelligent agency is not merely a collection of patterns. Perhaps its distinctive engineering property is the ability to form, test, preserve, revise and responsibly apply patterns with others.
 
 This is an open hypothesis. Historical CoTurtles, CoPriMath, CoRelagram and CoTheoryAll semantics and external scholarship require further reconciliation.
+
+**Carry this:** Patterns become useful to an agency when they can be tested, revised and responsibly shared.
