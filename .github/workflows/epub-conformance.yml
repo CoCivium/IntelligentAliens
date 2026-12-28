@@ -1,0 +1,59 @@
+name: EPUB conformance gate
+on:
+  pull_request:
+    paths:
+      - 'editions/**'
+      - '.github/workflows/epub-conformance.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'editions/**'
+      - '.github/workflows/epub-conformance.yml'
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: Edition suffix already committed with a manifest (e.g. 0.4)
+        default: '0.4'
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    env:
+      EDITION: ${{ inputs.edition || '0.4' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify manifest and immutable bytes
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, re
+          from pathlib import Path
+          v = os.environ['EDITION']
+          if not re.fullmatch(r'[0-9]+(?:\.[0-9]+)+(?:-rc[0-9]+)?', v):
+              raise SystemExit('Invalid edition suffix')
+          epub = Path(f'editions/IntelligentAliens-v{v}.epub')
+          manifest = epub.with_suffix('.manifest.json')
+          expected = json.loads(manifest.read_text())['outputs'][epub.as_posix()]
+          actual = hashlib.sha256(epub.read_bytes()).hexdigest()
+          if actual != expected:
+              raise SystemExit('Manifest digest mismatch')
+          Path('edition.sha256').write_text(f'{actual}  {epub}\n')
+          PY
+      - name: Validate using CoPip's EPUBCheck version
+        run: |
+          set -euo pipefail
+          curl --fail --location --silent --show-error --retry 2 -o epubcheck.zip https://github.com/w3c/epubcheck/releases/download/v5.1.0/epubcheck-5.1.0.zip
+          unzip -q epubcheck.zip
+          java -jar epubcheck-5.1.0/epubcheck.jar "editions/IntelligentAliens-v${EDITION}.epub" --json epubcheck-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: epub-conformance-evidence
+          path: |
+            edition.sha256
+            epubcheck-report.json
+          if-no-files-found: warn
