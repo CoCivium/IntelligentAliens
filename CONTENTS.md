@@ -32,6 +32,7 @@ The fixed v0.4 edition contains chapters 00–15 and the epilogue candidate. Thi
 | 2.6 | Embodiment and cultural difference | Planned placeholder |
 | 2.7 | [Human and synthetic timescales: The lending of time](chapters/24-the-lending-of-time.md) | Chapter draft available, with [chapter 10](chapters/10-alien-clocks.md) |
 | 2.8 | The ethics of uncertainty | Planned placeholder |
+| 2.9 | [What machines drop when they whisper: Wake Tom first](chapters/25-wake-tom-first.md) | Chapter draft available, with a small public experiment |
 
 ## Part 3: The living commons
 

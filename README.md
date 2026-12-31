@@ -107,6 +107,7 @@ Earlier versions remain available below. [Initial working manuscript v0.1](BOOK.
 
 - [Building the alien we hope to understand](chapters/23-building-the-alien.md) - FU as an experimental nonfiction narrative.
 - [The lending of time](chapters/24-the-lending-of-time.md) - what a living mind and a synthetic one might lend each other: ripeness one way, no hurry the other.
+- [Wake Tom first](chapters/25-wake-tom-first.md) - what falls out when machines talk in shorthand: consent and kindness, before the numbers.
 
 - [Authorial voice and reader experience](AUTHORIAL-VOICE.md)
 - [A footnote to power](FOOTNOTE-TO-POWER.md)
