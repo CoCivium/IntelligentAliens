@@ -57,7 +57,7 @@ And here's the one that stays with us. We told Gemma, in so many words, that som
 
 It had heard that two things go together. After that, no experiment could reach it. We've met people like that. But we've never met two million of them, all deciding at once.
 
-*(Eight made-up things, four small models, one evening, one way of asking. Larger AIs do better. They aren't cured: in a study of 19 models on questions from economics, the best got about 84 in 100, and on results that had turned out to show no clear effect, they were right about 19 times in 100.)*
+*(Eight made-up things, four small models, one evening, one way of asking. Larger AIs should do better. They aren't cured: in a study of 19 models on questions from economics, the best got about 84 in 100, and on results that had turned out to show no clear effect, they were right about 19 times in 100.)*
 
 ## The same mistake, at the same moment
 
@@ -89,7 +89,7 @@ Think of her. She has nine seconds for each case. The machine has been right fou
 
 And then there's Stanislav Petrov. In September 1983 a Soviet computer told him that American missiles were on their way. One, and then four more. He judged that it was a false alarm, and he was right.
 
-It's always told as a story about a human heart. It's also a story about *causes.* He had helped to build the system, and knew that it had been rushed. He knew that nobody starts such a war with five missiles. And he waited for the radar on the ground, a second and different kind of eye, which saw nothing. He asked what *else* could make the light come on.
+It's always told as a story about a human heart. It's also a story about *causes.* He had helped to build the system, and knew that it had been rushed. He knew that nobody starts such a war with five missiles. And the radar on the ground, a second and different kind of eye, showed nothing. He asked what *else* could make the light come on.
 
 So what did he have that she hasn't? He knew how the machine could fail. He had a second sense that didn't share its faults. He could say no, and the no would count. And he had a few minutes.
 
@@ -112,7 +112,7 @@ A machine can keep the first two by itself, and it should. It can't do the last 
 
 We gave the same four AIs sixteen things that a program might do by itself. Remind somebody about a library book. Say good morning. Cancel an ambulance that seems to have been called by accident. Each was for one person, or for two million. Go ahead, or hold?
 
-Two of them said "hold" to nearly everything. One held back from saying good morning. It sounds safe. It isn't: a guard who stops everybody soon finds the door wedged open.
+Two of them said "hold" to nearly everything. They wouldn't even say good morning without asking first. It sounds safe. It isn't: a guard who stops everybody soon finds the door wedged open.
 
 Then we split the job, as we had [with time](https://github.com/CoCivium/CoCivium/blob/main/docs/Concepts/COTIME_R1.md) an hour before. **The AI says only how bad a mistake would be for one person. A plain rule, written by people, counts the people and decides.**
 
@@ -128,7 +128,7 @@ Before anybody celebrates: **it made fewer mistakes, and worse ones.** Asked str
 
 A score can go up while the thing that matters gets worse. That may be the most important line in the table, and it isn't in the table.
 
-The mend is on the next page. The rule now asks a second question. *Can it be undone?*
+So the rule below asks a second question. *Can it be undone?* We haven't yet tested how well an AI answers that one.
 
 ## The rule, in a language that can read itself
 
@@ -146,7 +146,7 @@ We chose Lisp out of respect, and for a reason. John McCarthy made it in the lat
 
 In 1969 McCarthy and Patrick Hayes also gave a name to a puzzle that this whole chapter lives inside. When you do one thing, what *else* changes, and how does a machine know what stays the same? Paint the door, and it's blue, and it hasn't moved. Every child knows. They called it the *frame problem*, and it hasn't gone away. It has grown up and been given the keys.
 
-We wrote the rule twice more, in Python and in JavaScript, because those are what our own small helper is made of. A test runs all three on every case, and fails if any two disagree. Different languages, one promise, each checking the others. If you've read the chapter on the Golden Braid, that's one, and it's 24 lines long.
+We wrote the rule twice more, in Python and in JavaScript, because those are what our own small helper is made of. A test runs all three on every case, and fails if any two disagree. Different languages, one promise, each checking the others. If you've read the chapter on the Golden Braid, that's one, and it fits on a page.
 
 ## Thank you, in several languages
 
