@@ -6,7 +6,7 @@ A living nonfiction project by rick Ballard, with AI-assisted editorial contribu
 
 - [Read the v0.4 working edition online](editions/IntelligentAliens-v0.4.md).
 - [Open or save the v0.4 EPUB](https://raw.githubusercontent.com/CoCivium/IntelligentAliens/049130ee17197436a971231e16b63f8622112c09/editions/IntelligentAliens-v0.4.epub) in an EPUB reader. This fixed edition contains numbered chapter drafts 00–15 and the epilogue candidate, with illustrations and front matter. [Edition manifest](editions/IntelligentAliens-v0.4.manifest.json).
-- [Continue with later chapter drafts 16–24](#further-research-wave). These are not yet part of v0.4.
+- [Continue with later chapter drafts 16–26](#further-research-wave). These are not yet part of v0.4.
 - [Traditional planning contents](CONTENTS.md) and [editorial direction](SUCCESSOR-20261215.md).
 
 Earlier versions remain available below. [Initial working manuscript v0.1](BOOK.md) is the shorter foundation.
@@ -108,6 +108,7 @@ Earlier versions remain available below. [Initial working manuscript v0.1](BOOK.
 - [Building the alien we hope to understand](chapters/23-building-the-alien.md) - FU as an experimental nonfiction narrative.
 - [The lending of time](chapters/24-the-lending-of-time.md) - what a living mind and a synthetic one might lend each other: ripeness one way, no hurry the other.
 - [Wake Tom first](chapters/25-wake-tom-first.md) - what falls out when machines talk in shorthand: consent and kindness, before the numbers.
+- [Fewer fire engines](chapters/26-fewer-fire-engines.md) - what small AIs make of cause and effect, two million people at once, and something better than a person at the button.
 
 - [Authorial voice and reader experience](AUTHORIAL-VOICE.md)
 - [A footnote to power](FOOTNOTE-TO-POWER.md)
